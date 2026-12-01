@@ -174,8 +174,10 @@ function start() {
   const glow = new Sprite(new SpriteMaterial({ map: glowTexture("rgba(255,211,138,.95)", "rgba(255,211,138,0)"), blending: AdditiveBlending,
                                                transparent: true, depthWrite: false }));
   glow.position.set(0, 34 * U, 0); glow.scale.set(95 * U, 95 * U, 1); scene.add(glow);
-  const sun = new Sprite(new SpriteMaterial({ map: glowTexture("rgba(255,250,236,1)", "rgba(255,226,163,0)"), transparent: true, depthWrite: false }));
-  sun.position.set(835 * U, 150 * U, 334 * U); // on the line from the dawn camera through the temple: the sun rises behind it, in the east sun.scale.set(700 * U, 700 * U, 1); scene.add(sun);
+  const sun = new Sprite(new SpriteMaterial({ map: glowTexture("rgba(255,244,214,.8)", "rgba(255,226,163,0)"), blending: AdditiveBlending,
+                                             transparent: true, depthWrite: false }));
+  // on the line from the dawn camera through the temple: the sun rises behind it, in the east
+  sun.position.set(835 * U, 105 * U, 334 * U); sun.scale.set(380 * U, 380 * U, 1); scene.add(sun);
   const sp = [];
   for (let i = 0; i < 700; i++) {
     const a = rnd() * Math.PI * 2, e = 0.34 + rnd() * 1.1, r = 2600; // above the towers as the causeway camera sees them: never specks behind the glass
