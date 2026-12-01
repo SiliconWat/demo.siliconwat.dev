@@ -178,11 +178,11 @@ function start() {
   sun.position.set(835 * U, 150 * U, 334 * U); // on the line from the dawn camera through the temple: the sun rises behind it, in the east sun.scale.set(700 * U, 700 * U, 1); scene.add(sun);
   const sp = [];
   for (let i = 0; i < 700; i++) {
-    const a = rnd() * Math.PI * 2, e = 0.12 + rnd() * 1.3, r = 2600;
+    const a = rnd() * Math.PI * 2, e = 0.34 + rnd() * 1.1, r = 2600; // above the towers as the causeway camera sees them: never specks behind the glass
     sp.push(Math.cos(a) * Math.cos(e) * r * U, Math.sin(e) * r * U, Math.sin(a) * Math.cos(e) * r * U);
   }
   const starGeo = new BufferGeometry(); starGeo.setAttribute("position", new Float32BufferAttribute(sp, 3));
-  const starMat = new PointsMaterial({ color: C.DUSK_INK, size: 1.6, sizeAttenuation: false, transparent: true, opacity: 0.8 });
+  const starMat = new PointsMaterial({ color: C.DUSK_INK, size: 1.4, sizeAttenuation: false, transparent: true, opacity: 0.8 });
   scene.add(new Points(starGeo, starMat));
   const NPG = 90, pageMat = new MeshBasicMaterial({ map: pageTexture(), color: "#fff3dc", side: DoubleSide, transparent: true, opacity: 0, depthWrite: false });
   const pages = new InstancedMesh(new PlaneGeometry(1.5 * U, 2 * U), pageMat, NPG), pagesBox = new Group();
