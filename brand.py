@@ -15,6 +15,11 @@ _TOK = io.open(os.path.join(HERE, "brand", "tokens.css"), encoding="utf-8").read
 ACCENT, ACCENT_DARK = "#c2410c", "#fdba74"
 # The drawn scan: paper and print ink. An illustration of a printed page, not a neutral, so it does not invert in dark.
 PAPER, PRINT = "#f3ecdc", "#2a2420"
+# The landing's scene (siliconwat.dev, A775(a)): illustration colors for a dusk sky, a dawn sky, glass and lamplight.
+# Like PAPER/PRINT they picture something, so they stay fixed in dark mode. Provisional, drawn for phase 2.
+SCENE = {"NIGHT": "#0c1226", "NIGHT_2": "#18213f", "GROUND": "#080c1a", "PALM": "#05080f", "LIGHT": "#ffd38a",
+         "GLASS": "#a9dcec", "GLASS_EDGE": "#e4f6ff", "DAWN": "#f3c9a6", "DAWN_2": "#fbe3c9", "SUN": "#ffe2a3",
+         "DUSK_INK": "#f6f1e4"}
 
 # The placeholder icon: a page with three printed lines, drawn in a 24-unit box. NOT a mark; Silicon Wat's own is unsettled.
 ICON_GLYPH = ('<rect x="5" y="3" width="14" height="18" rx="2.2" fill="none" stroke="{c}" stroke-width="1.8"/>'
@@ -38,6 +43,8 @@ def fill(text, keys=("bg", "surface", "surface-2", "line", "line-strong", "ink",
     for k in keys:
         for p in ("l", "d"):
             text = text.replace("@%s_%s@" % (p.upper(), k.upper().replace("-", "_")), tok("%s-%s" % (p, k)))
+    for _k, _v in SCENE.items():
+        text = text.replace("@%s@" % _k, _v)
     text = text.replace("@ACCENT@", ACCENT).replace("@ACCENT_DARK@", ACCENT_DARK).replace("@PAPER@", PAPER).replace("@PRINT@", PRINT)
     left = re.findall(r"@[A-Z_0-9]+@", text)
     assert not left, "unfilled brand placeholder(s): %s" % sorted(set(left))

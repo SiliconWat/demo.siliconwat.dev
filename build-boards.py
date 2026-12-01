@@ -378,7 +378,7 @@ def main():
     hpath = os.path.join(HERE, "heights.json")
     hts = json.load(io.open(hpath)) if os.path.exists(hpath) else {}
     hh = lambda f, base=H: max(base, int(hts.get(f, base)))
-    tall = lambda sfx: max([H] + [int(v) for k, v in hts.items() if k.endswith(sfx) and not k.startswith("D")])
+    tall = lambda sfx: max([H] + [int(v) for k, v in hts.items() if k.endswith(sfx) and k.startswith("S")])  # ocr phone boards only
     pages = [{"id": "ocr", "name": "ocr.siliconwat.dev"}]
     boards = []
     y_km = tall(".html") + 160
@@ -388,7 +388,7 @@ def main():
             io.open(os.path.join(HERE, f), "w", encoding="utf-8").write(page(sid, render, lang).replace("@CSSV@", cssv))
             boards.append({"file": f, "page": "ocr", "title": "%s · %s, %s, phone" % (sid, title, "English" if lang == "en" else "Khmer"),
                            "w": W, "h": hh(f), "x": i * (W + 80), "y": y})
-    y3 = y_km + max([H] + [int(v) for k, v in hts.items() if k.endswith("Km.html")]) + 160
+    y3 = y_km + max([H] + [int(v) for k, v in hts.items() if k.startswith("S") and k.endswith("Km.html")]) + 160
     x = 0
     for f, sid, render, title, dark, desk in (("D1.html", "1", D1, "1 · Empty, English, desktop", False, True),
                                                ("D4.html", "4", D4, "4 · Result, English, desktop", False, True),
@@ -398,7 +398,13 @@ def main():
         w = DW if desk else W
         boards.append({"file": f, "page": "ocr", "title": title, "w": w, "h": hh(f, DH if desk else H), "x": x, "y": y3})
         x += w + 80
-    canvas = {"pages": pages, "artboards": boards, "annotations": [], "launch": {"page": "ocr", "view": "canvas"}}
+    cpath = os.path.join(HERE, "canvas.json")
+    old = json.load(io.open(cpath, encoding="utf-8")) if os.path.exists(cpath) else {}
+    # another surface's boards (build-landing.py writes the page "landing") are kept as they are, never rewritten here
+    keep_pages = [p for p in old.get("pages", []) if p["id"] != "ocr"]
+    keep_boards = [b for b in old.get("artboards", []) if b.get("page") != "ocr"]
+    canvas = {"pages": keep_pages + pages, "artboards": keep_boards + boards, "annotations": [],
+              "launch": old.get("launch") or {"page": "ocr", "view": "canvas"}}
     io.open(os.path.join(HERE, "canvas.json"), "w", encoding="utf-8").write(json.dumps(canvas, ensure_ascii=False, indent=1))
     print("%d artboards written · board.css v=%s" % (len(boards), cssv))
 

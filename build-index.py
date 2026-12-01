@@ -8,10 +8,14 @@ from brand import fill
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 c = json.load(io.open(os.path.join(HERE, "canvas.json"), encoding="utf-8"))
-boards = sorted(c["artboards"], key=lambda b: (b["y"], b["x"]))
-rows = "".join(
-    '<li><a href="%s?v=%s&w=%d">%s</a><span class="m">%d px wide</span></li>' % (b["file"], hashlib.sha256(io.open(os.path.join(HERE, b["file"]), "rb").read()).hexdigest()[:8], b["w"], html.escape(b["title"]), b["w"])
-    for b in boards)
+def li(b):
+    return '<li><a href="%s?v=%s&w=%d">%s</a><span class="m">%d px wide</span></li>' % (b["file"], hashlib.sha256(io.open(os.path.join(HERE, b["file"]), "rb").read()).hexdigest()[:8], b["w"], html.escape(b["title"]), b["w"])
+
+
+# one list per surface, in the canvas's page order, each sorted as it sits on the wall
+boards = c["artboards"]
+rows = "".join('<h2>%s</h2><ul>%s</ul>' % (html.escape(p["name"]), "".join(li(b) for b in sorted([b for b in boards if b.get("page") == p["id"]], key=lambda b: (b["y"], b["x"]))))
+               for p in c["pages"])
 page = """<!doctype html>
 <html lang="en">
 <head>
@@ -23,11 +27,11 @@ page = """<!doctype html>
 <meta name="slurp" content="noindex,nofollow">
 <meta name="yandex" content="noindex,nofollow">
 <script src="./analytics.js"></script>
-<title>ocr.siliconwat.dev: drawings</title>
+<title>demo.siliconwat.dev: drawings</title>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://demo.siliconwat.dev/">
-<meta property="og:site_name" content="ocr.siliconwat.dev: drawings">
-<meta property="og:title" content="ocr.siliconwat.dev: drawings">
+<meta property="og:site_name" content="demo.siliconwat.dev: drawings">
+<meta property="og:title" content="demo.siliconwat.dev: drawings">
 <meta property="og:description" content="A free page that reads the Khmer Tipiṭaka in your own browser, drawn in English and Khmer. These are drawings: they read and charge nothing.">
 <meta property="og:image" content="https://demo.siliconwat.dev/og.png">
 <meta property="og:image:width" content="1200">
@@ -37,8 +41,8 @@ page = """<!doctype html>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<meta name="description" content="Drawings of ocr.siliconwat.dev, a free page that reads Pāli and Khmer printed in Khmer script. English and Khmer.">
-<meta name="twitter:title" content="ocr.siliconwat.dev: drawings">
+<meta name="description" content="Drawings of two Silicon Wat pages: the siliconwat.dev landing, a wat of glass drawn after Angkor Wat, and ocr.siliconwat.dev, a free page that reads Pāli and Khmer printed in Khmer script. English and Khmer.">
+<meta name="twitter:title" content="demo.siliconwat.dev: drawings">
 <meta name="twitter:description" content="A free page that reads the Khmer Tipiṭaka in your own browser, drawn in English and Khmer. These are drawings: they read and charge nothing.">
 <meta name="twitter:image" content="https://demo.siliconwat.dev/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -58,17 +62,19 @@ p{color:var(--dim)}
 .start b{color:var(--acc)}
 ul{list-style:none;margin:0;padding:0}
 li{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.05rem;margin:2rem 0 .4rem}
 li a{color:var(--fg)} .m{color:var(--dim);font-size:.85rem;white-space:nowrap}
 small{display:block;margin-top:2rem;color:var(--dim)}</style>
 </head>
 <body>
 <main>
 <div class="top"><button type="button" class="share" id="share" aria-label="Share this page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Share</button></div>
-<h1>ocr.siliconwat.dev: drawings</h1>
-<p>ocr.siliconwat.dev will be a free page from Silicon Wat<span style="font-size:.6em;vertical-align:.55em;line-height:0">&#8480;</span> that reads Pāli and Khmer printed in Khmer script, from a photo, a scan or a PDF of the Buddhist Institute edition of the Tipiṭaka (1927–69), entirely in the reader's own browser. Every screen is drawn on a phone in English and Khmer, with the empty and result screens on a computer and in dark mode.</p>
+<h1>demo.siliconwat.dev: drawings</h1>
+<p><b>siliconwat.dev, the landing.</b> Silicon Wat<span style="font-size:.6em;vertical-align:.55em;line-height:0">&#8480;</span> drawn after Angkor Wat, in glass: a design, and none of it is built. The plan drawn in lines of light, the temple in glass, the work that exists today inside it, and the temple at first light. Drawn flat here; the page itself will be 3D. Each step on a phone in English and Khmer, one on a computer, and a dark pass.</p>
+<p><b>ocr.siliconwat.dev.</b> It will be a free page from Silicon Wat<span style="font-size:.6em;vertical-align:.55em;line-height:0">&#8480;</span> that reads Pāli and Khmer printed in Khmer script, from a photo, a scan or a PDF of the Buddhist Institute edition of the Tipiṭaka (1927–69), entirely in the reader's own browser. Every screen is drawn on a phone in English and Khmer, with the empty and result screens on a computer and in dark mode.</p>
 <p>The icon is a placeholder: Silicon Wat's own mark is not settled.</p>
 <a class="start" href="wall.html"><b>Start here</b><br>Every screen on one wall. Drag to pan, pinch to zoom, tap a screen to open it.</a>
-<ul>%s</ul>
+%s
 <small>These are drawings. They read nothing and charge nothing, and nothing here is live. The Khmer is our own draft until a native reader approves it. Hidden from search by named crawler; shareable by link. Visits to this site are counted without cookies.</small>
 </main>
 <div id="toast" hidden>Link copied</div>

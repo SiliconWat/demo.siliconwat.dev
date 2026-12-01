@@ -1,6 +1,10 @@
 # demo.siliconwat.dev
 
-Drawings of `ocr.siliconwat.dev`: a free page that reads Pāli and Khmer printed in Khmer script (the Buddhist Institute edition of the Tipiṭaka, 1927–69) in the reader's own browser. Every state on a phone in English and Khmer, the empty and result screens on a computer, and one dark pass. These are drawings. They read nothing and charge nothing, and nothing here is live.
+Drawings of two Silicon Wat pages, one tab each on the wall.
+
+**`siliconwat.dev`, the landing:** Silicon Wat drawn after Angkor Wat, in glass. A design; none of it is built. Four steps of one scroll (the plan drawn in lines of light, the temple in glass, the work that exists today inside it, the temple at first light), each on a phone in English and Khmer, one on a computer, and a dark pass. Drawn flat here; the page itself will be 3D. Proportions are approximate, after published plans of Angkor Wat.
+
+**`ocr.siliconwat.dev`:** a free page that reads Pāli and Khmer printed in Khmer script (the Buddhist Institute edition of the Tipiṭaka, 1927–69) in the reader's own browser. Every state on a phone in English and Khmer, the empty and result screens on a computer, and one dark pass. These are drawings. They read nothing and charge nothing, and nothing here is live.
 
 **Front door:** <https://demo.siliconwat.dev/> · **The wall** (every screen at once): <https://demo.siliconwat.dev/wall.html>
 
@@ -8,17 +12,21 @@ Drawings of `ocr.siliconwat.dev`: a free page that reads Pāli and Khmer printed
 
 ```sh
 python3 -m http.server 8333 &      # measure.py reads the boards over HTTP
-python3 build-boards.py            # the boards + board.css + canvas.json, from the brand layer
+python3 build-boards.py            # the ocr boards + board.css + canvas.json, from the brand layer
+python3 build-landing.py           # the landing boards (L*.html) + landing.css, merged into canvas.json
 python3 measure.py                 # each board's real height → heights.json
-python3 build-boards.py            # again, so canvas.json carries the measured heights
+python3 build-boards.py && python3 build-landing.py   # again, so canvas.json carries the measured heights
 python3 build-index.py && python3 build-wall.py   # the front door and the wall, generated from canvas.json
 python3 build-og.py && python3 build-icons.py     # the link-preview card, the icons, the manifest
 node scripts/check-brand.mjs       # the vendored brand layer still matches brand.lock
 ```
 
-⛔ Never hand-edit a generated file (`*.html`, `board.css`, `canvas.json`, `heights.json`, the icons, `og.png`). Edit `build-boards.py`, `board.base.css` or `brand.py` (this surface's own colors and the placeholder icon live there, in one block).
+⛔ Never hand-edit a generated file (`*.html`, `board.css`, `landing.css`, `canvas.json`, `heights.json`, the icons, `og.png`). Edit `build-boards.py`, `build-landing.py`, `board.base.css`, `landing.base.css` or `brand.py` (this surface's own colors and the placeholder icon live there, in one block).
 
 ## What the build refuses
+
+The landing's generator refuses more on top (its `BARRED` list), plus any patterns in `barred.local.txt`, a gitignored file kept on the build machine for words that may not appear in a public file. Without it the build says so and checks only the public list.
+
 
 *Sign in*, the regulated words, a percentage outside the About screen (a progress figure), a countdown, a streak or a ranking, an AI model or vendor named as an author, and the heart, in the rendered text of every board; and the B-Emblem's path anywhere (it is HeartBank's mark; this is a Silicon Wat surface). In Khmer, the word for a bank.
 
