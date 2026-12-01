@@ -411,7 +411,7 @@ SCREENS = [("1", "Plan, drawn in light", L1), ("2", "Glass", L2), ("3", "Inside:
 
 def page(sid, render, lang, dark=False, desk=False):
     km = lang == "km"
-    t = (lambda e, k: k) if km else (lambda e, k: e)
+    t = (lambda e, k: keep(k) if isinstance(k, str) else k) if km else (lambda e, k: e)
     body = render(t, km, dark) if render is L4 else render(t, km)
     body = body.replace("℠", '<span class="sm">℠</span>')
     plain = re.sub(r"<[^>]+>", " ", re.sub(r"<svg.*?</svg>", " ", body, flags=re.S))
@@ -447,8 +447,13 @@ def page(sid, render, lang, dark=False, desk=False):
 
 
 # ── phase 3: the prototype, ONE page that scrolls through the 3D scene (landing.html) ───────────────────────────────────
+def keep(km):
+    """Safari (iOS 17.0 and 26.5) breaks a Khmer line BEFORE the repetition sign ៗ (/safari's record): keep such a word whole."""
+    return re.sub(r"([\u1780-\u17ff]+ៗ)", r'<span style="white-space:nowrap">\1</span>', km)
+
+
 def tt(en, km):
-    return '<span class="t-en">%s</span><span class="t-km" lang="km">%s</span>' % (en, km)
+    return '<span class="t-en">%s</span><span class="t-km" lang="km">%s</span>' % (en, keep(km))
 
 
 def proto_cards():
@@ -493,7 +498,7 @@ def proto(scene_js, scene_v, css):
     js = r"""(function(){var root=document.documentElement;
 function pressed(sel,key,v){document.querySelectorAll(sel).forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset[key]===v))})}
 function setLang(l){root.classList.toggle('km',l==='km');root.classList.toggle('en',l!=='km');root.lang=l==='km'?'km':'en';pressed('[data-lang]','lang',l)}
-var l=null;try{l=localStorage.getItem('sw-lang')}catch(e){}
+var lq=location.search.match(/[?&]lang=(en|km)\b/),l=lq?lq[1]:null;if(!l){try{l=localStorage.getItem('sw-lang')}catch(e){}}
 if(!l&&/^km\b/i.test(navigator.language||''))l='km';
 if(!l){try{l=Intl.DateTimeFormat().resolvedOptions().timeZone==='Asia/Phnom_Penh'?'km':'en'}catch(e){l='en'}}
 setLang(l);
