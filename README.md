@@ -18,6 +18,17 @@ python3 measure.py                 # each board's real height → heights.json
 python3 build-boards.py && python3 build-landing.py   # again, so canvas.json carries the measured heights
 python3 build-index.py && python3 build-wall.py   # the front door and the wall, generated from canvas.json
 python3 build-og.py && python3 build-icons.py     # the link-preview card, the icons, the manifest
+```
+
+**The landing prototype** (`landing.html`, phase 3) scrolls through a 3D scene built in code (`landing-scene.src.js`, three.js 0.187.0). The page is written by `build-landing.py`; the scene is bundled into `landing-scene.js`, outside the repo's folder so no `node_modules` lands here:
+
+```sh
+B=$(mktemp -d) && (cd $B && npm init -y >/dev/null && npm i three@0.187.0 esbuild@0.25)
+NODE_PATH=$B/node_modules $B/node_modules/.bin/esbuild landing-scene.src.js --bundle --minify --format=esm --target=es2020,safari16 --outfile=landing-scene.js
+python3 build-landing.py && python3 stamp-analytics.py
+```
+
+`?debug` shows the scroll position and frame rate; `?stills` shows the four drawn stills instead of the 3D (what reduced motion, Save-Data and no WebGL get); `?beat=N` jumps to step N.
 node scripts/check-brand.mjs       # the vendored brand layer still matches brand.lock
 ```
 

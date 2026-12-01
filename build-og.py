@@ -49,7 +49,13 @@ SHELL = """<!doctype html><html><head><meta charset="utf-8">
 </body></html>"""
 
 
+import importlib.util as _ilu
+_sp = _ilu.spec_from_file_location("landing", os.path.join(HERE, "build-landing.py")); _L = _ilu.module_from_spec(_sp); _sp.loader.exec_module(_L)
+_ELEV = _L.fill(_L.elevation_svg(label="A temple of glass drawn after Angkor Wat")).replace('class="scene"', 'style="position:absolute;right:70px;top:35px;height:560px;width:auto"')
+
 CARDS = {
+    "og-landing.png": '<div class="inner" style="max-width:600px"><h1 style="font-size:76px">siliconwat.dev</h1>'
+                      '<p style="max-width:20ch">Silicon Wat, drawn after Angkor Wat, in glass. A design: none of it is built.</p></div>' + _ELEV,
     "og.png": '<div class="inner"><div class="pali">ឯវំ មេ សុតំ ។</div><h1 style="font-size:84px">ocr.siliconwat.dev</h1>'
               '<p style="max-width:26ch">Read a page of the Tipiṭaka, in your own browser. Drawings, in English and Khmer.</p></div>',
 }

@@ -299,27 +299,52 @@ def header(t, km):
             '<span class="sharebtn" aria-label="%s">%s</span></span></header>' % (langs, t("Share", "ចែករំលែក"), SHARE))
 
 
-DRAWN = ("[ a drawing of the 3D scene ]", "[ គំនូរនៃទិដ្ឋភាព 3D ]")
+# ── the words, ONE copy: the boards and the prototype both read them, so they cannot drift ─────────────────────────────
+COPY = {
+    "drawn": ("[ a drawing of the 3D scene ]", "[ គំនូរនៃទិដ្ឋភាព 3D ]"),
+    "scroll": ("Scroll", "រំកិលចុះក្រោម"),
+    "lab1": ("The plan of Angkor Wat drawn in lines of light: the moat, the west causeway, the galleries and the five towers",
+             "ប្លង់អង្គរវត្ត គូរដោយខ្សែពន្លឺ៖ គូ ផ្លូវដើរខាងលិច ថែវ និងកំពូលទាំងប្រាំ"),
+    "cap1a": ("Silicon Wat ℠, drawn after Angkor Wat, in glass.", "Silicon Wat ℠ គូរតាមលំនាំអង្គរវត្ត ជាកញ្ចក់។"),
+    "cap1b": ("A design: none of it is built yet.", "នេះជាការរចនាប៉ុណ្ណោះ៖ មិនទាន់មានអ្វីត្រូវបានសាងសង់នៅឡើយទេ។"),
+    "lab2": ("The temple seen from the west, in glass, with light inside", "ប្រាសាទមើលពីទិសខាងលិច ជាកញ្ចក់ មានពន្លឺនៅខាងក្នុង"),
+    "cap2a": ("Glass is made of silica. A wat of glass hides nothing.", "កញ្ចក់ធ្វើពីស៊ីលីកា។ វត្តកញ្ចក់ មិនលាក់បាំងអ្វីឡើយ។"),
+    "cap2b": ("The plan, the galleries and the five towers follow Angkor Wat. Only the material is new.",
+              "ប្លង់ ថែវ និងកំពូលទាំងប្រាំ យកតាមអង្គរវត្ត។ មានតែសម្ភារៈទេដែលថ្មី។"),
+    "lab3": ("Inside the central tower: the light is a column of pages", "ខាងក្នុងកំពូលកណ្តាល៖ ពន្លឺជាជួរទំព័រ"),
+    "cap3a": ("Inside it, the work that exists today.", "នៅខាងក្នុង គឺការងារដែលមានពិតនៅថ្ងៃនេះ។"),
+    "cap3b": ("The building is a design. The work inside it is real, and all of it is public.",
+              "អគារនេះជាការរចនា។ ការងារខាងក្នុងគឺពិតប្រាកដ ហើយទាំងអស់បើកជាសាធារណៈ។"),
+    "work": ("The work, now", "ការងារ ពេលនេះ"),
+    "lab4": ("The temple at first light, the sun rising behind it", "ប្រាសាទនៅពេលព្រឹកព្រលឹម ព្រះអាទិត្យរះនៅខាងក្រោយ"),
+    "cap4a": ("One wat, three jewels.", "វត្តមួយ ត្រៃរតនៈ។"),
+    "cap4b": ("Silicon Wat ℠ keeps one site for each of the Buddha, the Dharma and the Sangha.",
+              "Silicon Wat ℠ មានគេហទំព័រមួយ សម្រាប់ព្រះពុទ្ធ ព្រះធម៌ និងព្រះសង្ឃ នីមួយៗ។"),
+    "jewels": ("The Three Jewels", "ត្រៃរតនៈ"),
+    "about": ("About Silicon Wat ℠", "អំពី Silicon Wat ℠"),
+    "operated": ("Operated by Thon Ly until Silicon Wat ℠ is a nonprofit · support@siliconwat.dev",
+                 "ដំណើរការដោយ Thon Ly រហូតដល់ Silicon Wat ℠ ក្លាយជាអង្គការមិនរកប្រាក់ចំណេញ · support@siliconwat.dev"),
+    "visits": ("Visits are counted without cookies.", "ការចូលមើលត្រូវបានរាប់ដោយគ្មានខូគី។"),
+    # the founder line (founder 2026-12-01, "let's go with Reciter"): never the CEO clause on a Silicon Wat page
+    "founder": ('<a href="https://thonly.org">Thon Ly</a> is the Founder · <a href="https://missaquarius.com">Miss Aquarius℠ Titleholder</a> is the Reciter',
+                '<a href="https://thonly.org">Thon Ly</a> ជាស្ថាបនិក · <a href="https://missaquarius.com">Miss Aquarius℠ Titleholder</a> ជាអ្នកសូត្រ'),
+    "themes": (("System", "Light", "Dark"), ("ប្រព័ន្ធ", "ភ្លឺ", "ងងឹត")),
+}
+JEWELS = [(("Buddha", "ព្រះពុទ្ធ"), ("siliconwat.com", "siliconwat.com"), "https://siliconwat.com", False),
+          (("Dharma", "ព្រះធម៌"), ("siliconwat.dev · you are here", "siliconwat.dev · អ្នកនៅទីនេះ"), None, True),
+          (("Sangha", "ព្រះសង្ឃ"), ("siliconwat.org", "siliconwat.org"), "https://siliconwat.org", False)]
+DRAWN = COPY["drawn"]
 
 
 def L1(t, km):
-    lab = t("The plan of Angkor Wat drawn in lines of light: the moat, the west causeway, the galleries and the five towers",
-            "ប្លង់អង្គរវត្ត គូរដោយខ្សែពន្លឺ៖ គូ ផ្លូវដើរខាងលិច ថែវ និងកំពូលទាំងប្រាំ")
     return ('<div class="hero">%s%s<p class="cap1">%s</p><p class="cap2">%s</p><span class="drawn">%s</span><span class="cue">%s ↓</span></div>'
-            % (header(t, km), plan_svg().replace('aria-label="%s"', 'aria-label="%s"' % lab),
-               t("Silicon Wat ℠, drawn after Angkor Wat, in glass.", "Silicon Wat ℠ គូរតាមលំនាំអង្គរវត្ត ជាកញ្ចក់។"),
-               t("A design: none of it is built yet.", "នេះជាការរចនាប៉ុណ្ណោះ៖ មិនទាន់មានអ្វីត្រូវបានសាងសង់នៅឡើយទេ។"),
-               t(*DRAWN), t("Scroll", "រំកិលចុះក្រោម")))
+            % (header(t, km), plan_svg().replace('aria-label="%s"', 'aria-label="%s"' % t(*COPY["lab1"])),
+               t(*COPY["cap1a"]), t(*COPY["cap1b"]), t(*DRAWN), t(*COPY["scroll"])))
 
 
 def L2(t, km):
-    lab = t("The temple seen from the west, in glass, with light inside", "ប្រាសាទមើលពីទិសខាងលិច ជាកញ្ចក់ មានពន្លឺនៅខាងក្នុង")
     return ('<div class="hero">%s%s<p class="cap1">%s</p><p class="cap2">%s</p><span class="drawn">%s</span></div>'
-            % (header(t, km), elevation_svg(label=lab),
-               t("Glass is made of silica. A wat of glass hides nothing.", "កញ្ចក់ធ្វើពីស៊ីលីកា។ វត្តកញ្ចក់ មិនលាក់បាំងអ្វីឡើយ។"),
-               t("The plan, the galleries and the five towers follow Angkor Wat. Only the material is new.",
-                 "ប្លង់ ថែវ និងកំពូលទាំងប្រាំ យកតាមអង្គរវត្ត។ មានតែសម្ភារៈទេដែលថ្មី។"),
-               t(*DRAWN)))
+            % (header(t, km), elevation_svg(label=t(*COPY["lab2"])), t(*COPY["cap2a"]), t(*COPY["cap2b"]), t(*DRAWN)))
 
 
 CARDS = [
@@ -356,37 +381,21 @@ def cards(t):
 
 
 def L3(t, km):
-    lab = t("Inside the central tower: the light is a column of pages", "ខាងក្នុងកំពូលកណ្តាល៖ ពន្លឺជាជួរទំព័រ")
     return ('<div class="hero">%s%s<p class="cap1">%s</p><p class="cap2">%s</p><span class="drawn">%s</span></div>'
             '<h2 class="wh">%s</h2>%s'
-            % (header(t, km), inside_svg(label=lab),
-               t("Inside it, the work that exists today.", "នៅខាងក្នុង គឺការងារដែលមានពិតនៅថ្ងៃនេះ។"),
-               t("The building is a design. The work inside it is real, and all of it is public.",
-                 "អគារនេះជាការរចនា។ ការងារខាងក្នុងគឺពិតប្រាកដ ហើយទាំងអស់បើកជាសាធារណៈ។"),
-               t(*DRAWN), t("The work, now", "ការងារ ពេលនេះ"), cards(t)))
+            % (header(t, km), inside_svg(label=t(*COPY["lab3"])), t(*COPY["cap3a"]), t(*COPY["cap3b"]), t(*DRAWN), t(*COPY["work"]), cards(t)))
 
 
 def L4(t, km, dark=False):
-    lab = t("The temple at first light, the sun rising behind it", "ប្រាសាទនៅពេលព្រឹកព្រលឹម ព្រះអាទិត្យរះនៅខាងក្រោយ")
-    themes = "".join('<span%s>%s</span>' % (' class="on"' if i == (2 if dark else 0) else "", x) for i, x in enumerate(t(("System", "Light", "Dark"), ("ប្រព័ន្ធ", "ភ្លឺ", "ងងឹត"))))
+    themes = "".join('<span%s>%s</span>' % (' class="on"' if i == (2 if dark else 0) else "", x) for i, x in enumerate(t(*COPY["themes"])))
     jewels = "".join('<div class="jewel%s"><b>%s</b><span>%s</span></div>' % (" here" if here else "", t(*name), t(*where))
-                     for name, where, here in ((("Buddha", "ព្រះពុទ្ធ"), ("siliconwat.com", "siliconwat.com"), False),
-                                               (("Dharma", "ព្រះធម៌"), ("siliconwat.dev · you are here", "siliconwat.dev · អ្នកនៅទីនេះ"), True),
-                                               (("Sangha", "ព្រះសង្ឃ"), ("siliconwat.org", "siliconwat.org"), False)))
+                     for name, where, _href, here in JEWELS)
+    founder = re.sub(r' href="[^"]*"', "", t(*COPY["founder"]))  # a drawing links nowhere
     return ('<div class="hero dawn">%s%s<p class="cap1">%s</p><p class="cap2">%s</p><span class="drawn">%s</span></div>'
             '<h2 class="wh">%s</h2>%s<a class="about">%s →</a>'
             '<div class="lfoot"><p>%s</p><p>%s</p><div class="row2"><span class="who">%s</span><span class="seg">%s</span></div></div>'
-            % (header(t, km), dawn_svg(label=lab),
-               t("One wat, three jewels.", "វត្តមួយ ត្រៃរតនៈ។"),
-               t("Silicon Wat ℠ keeps one site for each of the Buddha, the Dharma and the Sangha.",
-                 "Silicon Wat ℠ មានគេហទំព័រមួយ សម្រាប់ព្រះពុទ្ធ ព្រះធម៌ និងព្រះសង្ឃ នីមួយៗ។"),
-               t(*DRAWN), t("The Three Jewels", "ត្រៃរតនៈ"), jewels, t("About Silicon Wat ℠", "អំពី Silicon Wat ℠"),
-               t("Operated by Thon Ly until Silicon Wat ℠ is a nonprofit · support@siliconwat.dev",
-                 "ដំណើរការដោយ Thon Ly រហូតដល់ Silicon Wat ℠ ក្លាយជាអង្គការមិនរកប្រាក់ចំណេញ · support@siliconwat.dev"),
-               t("Visits are counted without cookies.", "ការចូលមើលត្រូវបានរាប់ដោយគ្មានខូគី។"),
-               # the founder line (founder 2026-12-01, "let's go with Reciter"): never the CEO clause on a Silicon Wat page
-               t('<a>Thon Ly</a> is the Founder · <a>Miss Aquarius℠ Titleholder</a> is the Reciter',
-                 '<a>Thon Ly</a> ជាស្ថាបនិក · <a>Miss Aquarius℠ Titleholder</a> ជាអ្នកសូត្រ'), themes))
+            % (header(t, km), dawn_svg(label=t(*COPY["lab4"])), t(*COPY["cap4a"]), t(*COPY["cap4b"]), t(*DRAWN),
+               t(*COPY["jewels"]), jewels, t(*COPY["about"]), t(*COPY["operated"]), t(*COPY["visits"]), founder, themes))
 
 
 def D2(t, km):
@@ -437,6 +446,102 @@ def page(sid, render, lang, dark=False, desk=False):
 """ % (lang, cls, DW if desk else W, sid, B.FONTS, '<div class="band">%s</div>' % band if band else "", fill(body))
 
 
+# ── phase 3: the prototype, ONE page that scrolls through the 3D scene (landing.html) ───────────────────────────────────
+def tt(en, km):
+    return '<span class="t-en">%s</span><span class="t-km" lang="km">%s</span>' % (en, km)
+
+
+def proto_cards():
+    out = []
+    for kind, title, body, credit, chip, go, url, quote in CARDS:
+        out.append('<div class="card">%s<h3>%s</h3>%s<p>%s</p>%s<span class="chip">%s</span><a class="go" href="https://%s">%s</a><span class="url">%s</span></div>'
+                   % (spot(kind), tt(*title), '<blockquote>%s</blockquote>' % tt(*quote) if quote else "", tt(*body),
+                      '<p>%s</p>' % tt(*credit) if credit else "", tt(*chip), url, tt(*go), url))
+    return "".join(out)
+
+
+def proto(scene_js, scene_v, css):
+    stills = [plan_svg().replace('aria-label="%s"', 'aria-label="%s"' % COPY["lab1"][0]), elevation_svg(label=COPY["lab2"][0]),
+              inside_svg(label=COPY["lab3"][0]), dawn_svg(label=COPY["lab4"][0])]
+
+    def beat(i, a, b, dawn=False):
+        return ('<section class="beat%s" data-beat="%d"><figure class="still">%s</figure><div class="cap"><p class="cap1">%s</p><p class="cap2">%s</p>%s</div></section>'
+                % (" dawn" if dawn else "", i, stills[i], tt(*COPY[a]), tt(*COPY[b]), '<span class="cue">%s ↓</span>' % tt(*COPY["scroll"]) if i == 0 else ""))
+    jewels = "".join('<%s class="jewel%s"%s><b>%s</b><span>%s</span></%s>' % ("a" if href else "div", " here" if here else "", ' href="%s"' % href if href else "",
+                                                                         tt(*name), tt(*where), "a" if href else "div")
+                     for name, where, href, here in JEWELS)
+    themes = "".join('<button type="button" data-theme="%s"><b>%s</b></button>' % (k, tt(en, km)) for k, en, km in
+                     zip(("system", "light", "dark"), COPY["themes"][0], COPY["themes"][1]))
+    body = ('<header class="bar"><span class="wm">Silicon Wat ℠</span><span class="hr"><span class="seg"><button type="button" data-lang="en"><b>EN</b></button>'
+            '<button type="button" data-lang="km"><b>ខ្មែរ</b></button></span><button type="button" class="icon" id="share" aria-label="Share">%s</button></span>'
+            '<div class="draft">Khmer: our draft, not yet reviewed · ភាសាខ្មែរ៖ សេចក្តីព្រាងរបស់យើង មិនទាន់បានពិនិត្យ</div></header>'
+            '<main>%s%s%s<section class="panel"><h2>%s</h2>%s</section>%s<section class="panel"><h2>%s</h2>%s<a class="about" href="https://siliconwat.dev/about">%s →</a></section>'
+            '<footer class="panel"><p>%s</p><p>%s</p><div class="row2"><span class="who">%s</span><span class="seg">%s</span></div>'
+            '<p class="proto">%s</p></footer></main><div id="toast" hidden>%s</div>'
+            % (SHARE, beat(0, "cap1a", "cap1b"), beat(1, "cap2a", "cap2b"), beat(2, "cap3a", "cap3b"), tt(*COPY["work"]), proto_cards(),
+               beat(3, "cap4a", "cap4b", dawn=True), tt(*COPY["jewels"]), jewels, tt(*COPY["about"]), tt(*COPY["operated"]), tt(*COPY["visits"]),
+               tt(*COPY["founder"]), themes,
+               tt("A prototype on the drawings site: it charges nobody, and nothing here is built.",
+                  "គំរូសាកល្បង នៅលើគេហទំព័រគំនូរ៖ មិនគិតប្រាក់នរណាទេ ហើយគ្មានអ្វីនៅទីនេះត្រូវបានសាងសង់ទេ។"),
+               tt("Link copied", "បានចម្លងតំណ")))
+    body = body.replace("℠", '<span class="sm">℠</span>').replace('<span class="sm"><span class="sm">℠</span></span>', '<span class="sm">℠</span>')
+    plain = re.sub(r"<[^>]+>", " ", re.sub(r"<(svg|script|style)\b.*?</\1>", " ", body, flags=re.S))
+    for pat in BARRED + [r"ធនាគារ"]:
+        assert not re.search(pat, plain, re.I), "landing.html: barred %r" % pat
+    assert not re.search(r"\d\s*%|[០-៩]\s*%", plain), "landing.html: a percentage"
+    assert B.EMBLEM_SIG not in body, "landing.html: the B-Emblem path is in a Silicon Wat page"
+    js = r"""(function(){var root=document.documentElement;
+function pressed(sel,key,v){document.querySelectorAll(sel).forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset[key]===v))})}
+function setLang(l){root.classList.toggle('km',l==='km');root.classList.toggle('en',l!=='km');root.lang=l==='km'?'km':'en';pressed('[data-lang]','lang',l)}
+var l=null;try{l=localStorage.getItem('sw-lang')}catch(e){}
+if(!l&&/^km\b/i.test(navigator.language||''))l='km';
+if(!l){try{l=Intl.DateTimeFormat().resolvedOptions().timeZone==='Asia/Phnom_Penh'?'km':'en'}catch(e){l='en'}}
+setLang(l);
+document.querySelectorAll('[data-lang]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang);try{localStorage.setItem('sw-lang',b.dataset.lang)}catch(e){}dispatchEvent(new Event('resize'))})});
+function setTheme(m){root.classList.remove('t-system','t-light','t-dark');root.classList.add('t-'+m);pressed('[data-theme]','theme',m)}
+var m='system';try{m=localStorage.getItem('sw-theme')||'system'}catch(e){}
+setTheme(m);
+document.querySelectorAll('[data-theme]').forEach(function(b){b.addEventListener('click',function(){setTheme(b.dataset.theme);try{localStorage.setItem('sw-theme',b.dataset.theme)}catch(e){}})});
+document.getElementById('share').addEventListener('click',async function(){var url=location.href.split('?')[0];
+try{if(navigator.share){await navigator.share({title:document.title,url:url});return}}catch(e){if(e&&e.name==='AbortError')return}
+try{await navigator.clipboard.writeText(url);var t=document.getElementById('toast');t.hidden=false;setTimeout(function(){t.hidden=true},2200)}catch(e){window.prompt('',url)}});
+var bm=location.search.match(/[?&]beat=(\d)/);if(bm)addEventListener('load',function(){var el=document.querySelector('[data-beat="'+bm[1]+'"]');if(el)el.scrollIntoView()});
+})();"""
+    colors = json.dumps(dict((k, v) for k, v in __import__("brand").SCENE.items()))
+    return """<!doctype html>
+<html lang="en" class="en t-system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="googlebot" content="noindex,nofollow"><meta name="bingbot" content="noindex,nofollow">
+<meta name="slurp" content="noindex,nofollow"><meta name="yandex" content="noindex,nofollow">
+<title>siliconwat.dev: the landing, a prototype</title>
+<meta name="description" content="Silicon Wat, drawn after Angkor Wat, in glass: a design, and none of it is built. A prototype of the siliconwat.dev landing, in English and Khmer.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="demo.siliconwat.dev">
+<meta property="og:title" content="siliconwat.dev: the landing, a prototype">
+<meta property="og:description" content="Silicon Wat, drawn after Angkor Wat, in glass: a design, and none of it is built. Scroll through it in 3D.">
+<meta property="og:url" content="https://demo.siliconwat.dev/landing.html">
+<meta property="og:image" content="https://demo.siliconwat.dev/og-landing.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A temple of glass drawn after Angkor Wat, at dusk, with light inside.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://demo.siliconwat.dev/og-landing.png">
+<meta name="theme-color" content="@NIGHT@">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>[hidden]{display:none!important}</style>
+%s
+<style>%s</style>
+<script src="./analytics.js"></script>
+<script type="application/json" id="scene-colors">%s</script>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+%s
+<script>%s</script>
+<script type="module" src="%s?v=%s"></script>
+</body>
+</html>
+""" % (B.FONTS, css, colors, fill(body), js, scene_js, scene_v)
+
+
 def main():
     lcss = fill(io.open(os.path.join(HERE, "landing.base.css"), encoding="utf-8").read())
     io.open(os.path.join(HERE, "landing.css"), "w", encoding="utf-8").write(lcss)
@@ -465,6 +570,14 @@ def main():
         w = DW if desk else W
         boards.append({"file": f, "page": PAGE, "title": title, "w": w, "h": hh(f, DH if desk else H), "x": x, "y": y3})
         x += w + 80
+    pcss = fill(io.open(os.path.join(HERE, "landing-proto.base.css"), encoding="utf-8").read())
+    sjs = os.path.join(HERE, "landing-scene.js")
+    if os.path.exists(sjs):
+        sv = hashlib.sha256(io.open(sjs, "rb").read()).hexdigest()[:8]
+        io.open(os.path.join(HERE, "landing.html"), "w", encoding="utf-8").write(proto("landing-scene.js", sv, pcss))
+        print("landing.html written (scene v=%s)" % sv)
+    else:
+        print("landing.html NOT written: landing-scene.js is missing; bundle it first (README)")
     cpath = os.path.join(HERE, "canvas.json")
     canvas = json.load(io.open(cpath, encoding="utf-8")) if os.path.exists(cpath) else {"pages": [], "artboards": [], "annotations": []}
     canvas["pages"] = [{"id": PAGE, "name": "siliconwat.dev (the landing)"}] + [p for p in canvas["pages"] if p["id"] != PAGE]

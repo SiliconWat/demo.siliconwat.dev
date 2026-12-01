@@ -1,0 +1,85 @@
+/* The siliconwat.dev landing prototype (A775(a), phase 3), filled by build-landing.py into landing.html.
+   The scene's colors are illustration and stay fixed in both themes; the panels follow the theme. */
+:root{--bg:@L_BG@;--surface:@L_SURFACE@;--line:@L_LINE@;--line-strong:@L_LINE_STRONG@;--ink:@L_INK@;--ink-dim:@L_INK_DIM@;
+  --ink-faint:@L_INK_FAINT@;--accent:@ACCENT@;--edge:color-mix(in oklab,var(--accent) 32%,transparent)}
+html.t-dark{--bg:@D_BG@;--surface:@D_SURFACE@;--line:@D_LINE@;--line-strong:@D_LINE_STRONG@;--ink:@D_INK@;--ink-dim:@D_INK_DIM@;
+  --ink-faint:@D_INK_FAINT@;--accent:@ACCENT_DARK@}
+@media (prefers-color-scheme:dark){html.t-system{--bg:@D_BG@;--surface:@D_SURFACE@;--line:@D_LINE@;--line-strong:@D_LINE_STRONG@;
+  --ink:@D_INK@;--ink-dim:@D_INK_DIM@;--ink-faint:@D_INK_FAINT@;--accent:@ACCENT_DARK@}}
+*{box-sizing:border-box}
+html,body{margin:0;background:@NIGHT@;color:@DUSK_INK@}
+body{font:16px/1.55 "IBM Plex Sans",ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html.km body{font-family:"IBM Plex Sans","Noto Sans Khmer","Khmer Sangam MN",sans-serif;line-height:1.75}
+.t-km{display:none}
+html.km .t-en{display:none}
+html.km .t-km{display:inline}
+a{color:inherit}
+#scene{position:fixed;inset:0;width:100%;height:100%;display:none}
+html.live #scene{display:block}
+.bar{position:fixed;top:0;left:0;right:0;z-index:3;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;
+  padding:12px 20px;color:@DUSK_INK@;background:color-mix(in oklab,@NIGHT@ 55%,transparent);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.bar .wm{font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.sm{font-size:.6em;vertical-align:.55em;line-height:0;margin-left:.03em}
+.seg{display:inline-flex;border:1px solid color-mix(in oklab,currentColor 30%,transparent);border-radius:999px;padding:2px;font-size:12.5px}
+.seg button{font:inherit;color:inherit;background:none;border:0;border-radius:999px;padding:4px 11px;cursor:pointer;opacity:.72}
+.seg button[aria-pressed="true"]{background:currentColor;opacity:1}
+.seg button[aria-pressed="true"] b{color:@NIGHT@;font-weight:500}
+.panel .seg button[aria-pressed="true"] b{color:var(--bg)}
+.hr{display:flex;align-items:center;gap:8px}
+.icon{display:grid;place-items:center;width:34px;height:34px;border:1px solid color-mix(in oklab,currentColor 30%,transparent);
+  border-radius:50%;background:none;color:inherit;cursor:pointer}
+.draft{display:none;flex-basis:100%;font-size:11px;line-height:1.5;text-align:center;opacity:.78}
+html.km .draft{display:block}
+main{position:relative;z-index:1}
+.beat{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 16px 22px}
+.cap{max-width:34rem;padding:16px 18px;border-radius:16px;background:color-mix(in oklab,@NIGHT@ 74%,transparent);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.beat.dawn .cap{background:color-mix(in oklab,@DAWN_2@ 84%,transparent);color:#2b2030}
+.cap1{font-size:23px;line-height:1.28;font-weight:600;letter-spacing:-.01em;margin:0 0 6px}
+html.km .cap1{font-size:20px;line-height:1.65;letter-spacing:0}
+.cap2{margin:0;opacity:.78;font-size:15px}
+.cue{display:block;text-align:center;font-size:12.5px;opacity:.6;margin-top:14px}
+.still{display:none;margin:0}
+html.stills .still{display:block;margin:64px -16px 14px}
+html.stills .still svg{display:block;width:100%;height:auto;max-height:78vh}
+html.stills .beat{min-height:0;justify-content:flex-start;background:@NIGHT@}
+html.stills .beat.dawn{background:@DAWN@}
+.panel{background:var(--bg);color:var(--ink);padding:30px 20px 34px}
+.panel>*{max-width:40rem;margin-left:auto;margin-right:auto}
+.panel h2{font-size:20px;margin:0 auto 10px}
+html.km .panel h2{font-size:19px;line-height:1.6}
+.card{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:16px;margin-bottom:12px}
+.card h3{font-size:15px;margin:0 0 4px}
+.card p{margin:0;color:var(--ink-dim);font-size:14.5px}
+.card p+p{margin-top:8px}
+.card .spot{display:block;margin:0 0 10px;color:var(--ink)}
+.card blockquote{margin:0 0 8px;color:var(--ink);font-size:14.5px;border-left:3px solid var(--edge);padding-left:10px}
+.chip{display:inline-block;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;border:1px solid var(--line-strong);
+  border-radius:999px;padding:1px 8px;color:var(--ink-dim);margin-top:10px}
+.go{display:block;font-size:14px;font-weight:600;color:var(--accent);margin-top:10px;text-decoration:none}
+.url{display:block;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;color:var(--ink-faint);overflow-wrap:anywhere}
+.jewel{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:13px 0;border-top:1px solid var(--line);text-decoration:none}
+.jewel:first-of-type{border-top:0}
+.jewel b{font-size:15.5px}
+.jewel span{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12.5px;color:var(--ink-dim);text-align:right}
+.jewel.here span{color:var(--accent)}
+.about{display:block;font-weight:600;color:var(--accent);margin-top:14px;text-decoration:none}
+footer.panel{border-top:1px solid var(--line);font-size:13px;color:var(--ink-dim);padding-top:18px}
+footer p{margin:0 auto 6px}
+.row2{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:10px}
+.row2 .who{color:var(--ink)}
+.row2 .who a{text-underline-offset:2px}
+.proto{margin-top:14px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;color:var(--ink-faint)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:5;background:var(--ink);color:var(--bg);border-radius:999px;padding:8px 16px;font-size:14px}
+.hud{position:fixed;left:8px;bottom:8px;z-index:9;font:12px ui-monospace,monospace;background:#000b;color:#fff;padding:4px 8px;border-radius:6px}
+@media (min-width:900px){
+  .bar{padding:16px 56px}
+  .beat{padding:0 56px 9vh}
+  .cap{max-width:30rem}
+  .cap1{font-size:34px;line-height:1.18}
+  html.km .cap1{font-size:28px}
+  .cap2{font-size:17px}
+  html.stills .still{margin:76px auto 18px;max-width:900px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
