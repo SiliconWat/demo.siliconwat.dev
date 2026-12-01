@@ -31,7 +31,8 @@
 .about{display:block;font-weight:600;color:var(--accent);margin:14px 0 0}
 .lfoot{border-top:1px solid var(--line);margin-top:22px;padding-top:14px;font-size:12.5px;color:var(--ink-dim)}
 .lfoot p{margin:0 0 6px}
-.lfoot .who{color:var(--ink);font-size:13.5px}
+.lfoot .who{color:var(--ink);font-size:13px}
+.lfoot a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .lfoot .row2{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
 /* the desktop hero: words left, the scene right */
 .desk .hero{margin:0 -64px;padding:0 64px 40px}

@@ -375,16 +375,18 @@ def L4(t, km, dark=False):
                                                (("Sangha", "ព្រះសង្ឃ"), ("siliconwat.org", "siliconwat.org"), False)))
     return ('<div class="hero dawn">%s%s<p class="cap1">%s</p><p class="cap2">%s</p><span class="drawn">%s</span></div>'
             '<h2 class="wh">%s</h2>%s<a class="about">%s →</a>'
-            '<div class="lfoot"><p class="who">%s</p><p>%s</p><div class="row2"><span>%s</span><span class="seg">%s</span></div></div>'
+            '<div class="lfoot"><p>%s</p><p>%s</p><div class="row2"><span class="who">%s</span><span class="seg">%s</span></div></div>'
             % (header(t, km), dawn_svg(label=lab),
                t("One wat, three jewels.", "វត្តមួយ ត្រៃរតនៈ។"),
                t("Silicon Wat ℠ keeps one site for each of the Buddha, the Dharma and the Sangha.",
                  "Silicon Wat ℠ មានគេហទំព័រមួយ សម្រាប់ព្រះពុទ្ធ ព្រះធម៌ និងព្រះសង្ឃ នីមួយៗ។"),
                t(*DRAWN), t("The Three Jewels", "ត្រៃរតនៈ"), jewels, t("About Silicon Wat ℠", "អំពី Silicon Wat ℠"),
-               t("Thon Ly is the Founder", "Thon Ly ជាស្ថាបនិក"),
                t("Operated by Thon Ly until Silicon Wat ℠ is a nonprofit · support@siliconwat.dev",
                  "ដំណើរការដោយ Thon Ly រហូតដល់ Silicon Wat ℠ ក្លាយជាអង្គការមិនរកប្រាក់ចំណេញ · support@siliconwat.dev"),
-               t("Visits are counted without cookies.", "ការចូលមើលត្រូវបានរាប់ដោយគ្មានខូគី។"), themes))
+               t("Visits are counted without cookies.", "ការចូលមើលត្រូវបានរាប់ដោយគ្មានខូគី។"),
+               # the founder line (founder 2026-12-01, "let's go with Reciter"): never the CEO clause on a Silicon Wat page
+               t('<a>Thon Ly</a> is the Founder · <a>Miss Aquarius℠ Titleholder</a> is the Reciter',
+                 '<a>Thon Ly</a> ជាស្ថាបនិក · <a>Miss Aquarius℠ Titleholder</a> ជាអ្នកសូត្រ'), themes))
 
 
 def D2(t, km):
