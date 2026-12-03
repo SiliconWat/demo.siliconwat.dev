@@ -6,7 +6,7 @@
  "about_km": "siliconwat.dev គេហទំព័រព្រះធម៌ របស់ Silicon Wat ℠៖ ទំព័រដើម ទំព័រអំពី និងទំព័រសម្រាប់អាសយដ្ឋានដែលមិនមាន។",
  "accent": "#c2410c",
  "made": "2026-12-02",
- "commit": "874be38",
+ "commit": "7b3de9a",
  "groups": [
   {
    "name": "The landing",
@@ -227,6 +227,13 @@
    "name": "The landing · the footer",
    "name_km": "ទំព័រដើម · បាតទំព័រ",
    "entries": [
+    {
+     "key": "home:body.main.footer.p3.a.span1",
+     "en": "Privacy policy",
+     "km": "គោលការណ៍ឯកជនភាព",
+     "note": "a link, the footer",
+     "note_km": "តំណ · បាតទំព័រ"
+    },
     {
      "key": "home:body.main.footer.div.span1.span1",
      "en": "Thon Ly is the Founder · Miss Aquarius℠ Titleholder is the Reciter",
@@ -515,6 +522,209 @@
      "km": "ភាសាខ្មែរ៖ សេចក្តីព្រាងរបស់យើង មិនទាន់បានពិនិត្យ",
      "note": "under the title, on every page",
      "note_km": "ក្រោមចំណងជើង លើគ្រប់ទំព័រ"
+    }
+   ]
+  },
+  {
+   "name": "Waiting · the privacy policy (/privacy/), in English only until it has a Khmer version",
+   "name_km": "កំពុងរង់ចាំ · គោលការណ៍ឯកជនភាព (/privacy/) ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះ រហូតដល់មានកំណែជាភាសាខ្មែរ",
+   "waiting": true,
+   "entries": [
+    {
+     "key": "privacy:9eb370b7",
+     "en": "Draft of 2 December 2026.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:6f9a6ab4",
+     "en": "This policy covers siliconwat.dev, Silicon Wat ℠'s site for the Dharma. It is run by Thon Ly, personally, until Silicon Wat ℠ has a legal entity of its own. Contact: support@siliconwat.dev",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:5e1cac01",
+     "en": "What this site keeps about you",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:e26ed27a",
+     "en": "The site has no accounts, no forms and no log-in, and its pages are the same for everyone. It keeps a few small items in your own browser, and the records of the visit counter described below.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:792b5bfb",
+     "en": "In your browser",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:016ebbda",
+     "en": "Your language and your light or dark choice ( sw-lang , sw-theme ), once you choose them. They never leave your browser.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:06fa391f",
+     "en": "A random visit ID ( ma-device ). Made the first time a page opens. It is not your name or anything about you. It lets the visit counter tell one browser's visits from another's, so it is sent with every message to the counter.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:cc63a038",
+     "en": "You can remove them by clearing this site's data in your browser's settings.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:1d806152",
+     "en": "An earlier version of this site installed a service worker that kept copies of its pages in your browser. If your browser still has one, it removes itself and those copies the next time you visit.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:f4b77afb",
+     "en": "The visit counter",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:b9356c87",
+     "en": "Every page here sends a short message to the visit counter at thonly.org/api/track when it opens, and another when you click a link.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:4bfd6c90",
+     "en": "When a page opens: the page's address, the page that sent you here (as your browser reports it), and the utm source tag if the link you followed carried one.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:15ec9d10",
+     "en": "When you click a link: the link's address, and whether it leads to another page of this site.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:051d052a",
+     "en": "With every message: the random visit ID described above, your browser's time zone (such as Asia/Phnom Penh), and whether automation software is driving the browser.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:a35b0b7b",
+     "en": "The counter adds the time, your browser's user-agent string (its name and version and your operating system) and this site's name, and stores each message as a record. The record does not include your IP address. A running count of messages is kept for each visit ID, and most messages also send a notification with these details to the administrator's device. The records have no set deletion date.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:c69243be",
+     "en": "Nothing here reads the Global Privacy Control signal yet, so the counter runs whether or not your browser sends it.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:141395eb",
+     "en": "Cookies",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:98e3dcff",
+     "en": "This site's own code sets no cookies. The random visit ID above is kept in your browser's storage, not in a cookie.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:ea47dd39",
+     "en": "Who else handles data",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:e709bed2",
+     "en": "Cloudflare serves this site through Cloudflare Pages. It handles each request, including the address it came from, under its own privacy policy. It also runs Cloudflare Web Analytics on every page: a script loaded from static.cloudflareinsights.com that measures visits and how fast pages load, without cookies. We see only Cloudflare's totals for the site, never a person.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:a29204f3",
+     "en": "Google runs the visit counter's servers (Firebase, for thonly.org). It receives each message to the counter, including the address it came from, under its own privacy policy; it stores the counter's records and delivers its notifications.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:1d85d420",
+     "en": "Google Fonts serves the site's fonts and sees the request that fetches them, including the address it came from.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:35977313",
+     "en": "Links on these pages lead to other sites. Nothing is sent to a linked site until you follow the link, and then its own policy applies.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:3aaafdeb",
+     "en": "We do not sell anything we keep, or use it for advertising.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:42cb0564",
+     "en": "Still to be settled",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:5032cfaa",
+     "en": "Your rights where you live, how to make a request under them, and any transfer wording will be set out in the final version.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:bbd4b6a8",
+     "en": "Changes",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
+    },
+    {
+     "key": "privacy:5b7426ad",
+     "en": "Each change is published as its own version with its own date, at legal.333.eco, where every version stays.",
+     "km": null,
+     "note": "the privacy policy, /privacy/ (legal text: English only for now)",
+     "note_km": "គោលការណ៍ឯកជនភាព /privacy/ (អត្ថបទច្បាប់៖ ជាភាសាអង់គ្លេសតែប៉ុណ្ណោះសម្រាប់ពេលនេះ)"
     }
    ]
   },
