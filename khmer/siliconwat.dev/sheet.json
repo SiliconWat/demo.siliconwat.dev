@@ -1,0 +1,620 @@
+{
+ "version": 1,
+ "surface": "siliconwat.dev",
+ "title": "siliconwat.dev",
+ "about": "siliconwat.dev, the Dharma site of Silicon Wat ℠: the landing, About, and the page for an address that is not here.",
+ "about_km": "siliconwat.dev គេហទំព័រព្រះធម៌ របស់ Silicon Wat ℠៖ ទំព័រដើម ទំព័រអំពី និងទំព័រសម្រាប់អាសយដ្ឋានដែលមិនមាន។",
+ "accent": "#c2410c",
+ "made": "2026-12-02",
+ "commit": "874be38",
+ "groups": [
+  {
+   "name": "The landing",
+   "name_km": "ទំព័រដើម",
+   "entries": [
+    {
+     "key": "home:body.main.section1.div.p1.span1",
+     "en": "Silicon Wat, drawn after Angkor Wat, in glass.",
+     "km": "Silicon Wat គូរតាមលំនាំអង្គរវត្ត ជាកញ្ចក់។"
+    },
+    {
+     "key": "home:body.main.section1.div.p2.span1",
+     "en": "A design: none of it is built yet.",
+     "km": "នេះជាការរចនាប៉ុណ្ណោះ៖ មិនទាន់មានអ្វីត្រូវបានសាងសង់នៅឡើយទេ។"
+    },
+    {
+     "key": "home:body.main.section1.div.span.span1",
+     "en": "Scroll",
+     "km": "រំកិលចុះក្រោម"
+    },
+    {
+     "key": "home:body.main.section2.div.p1.span1",
+     "en": "Glass is made of silica. A wat of glass hides nothing.",
+     "km": "កញ្ចក់ធ្វើពីស៊ីលីកា។ វត្តកញ្ចក់ មិនលាក់បាំងអ្វីឡើយ។"
+    },
+    {
+     "key": "home:body.main.section2.div.p2.span1",
+     "en": "The plan, the galleries and the five towers follow Angkor Wat. Only the material is new.",
+     "km": "ប្លង់ ថែវ និងកំពូលទាំងប្រាំ យកតាមអង្គរវត្ត។ មានតែសម្ភារៈទេដែលថ្មី។"
+    },
+    {
+     "key": "home:body.main.section3.div.p1.span1",
+     "en": "Inside it, the work that exists today.",
+     "km": "នៅខាងក្នុង គឺការងារដែលមានពិតនៅថ្ងៃនេះ។"
+    },
+    {
+     "key": "home:body.main.section3.div.p2.span1",
+     "en": "The building is a design. The work inside it is real, and all of it is public.",
+     "km": "អគារនេះជាការរចនា។ ការងារខាងក្នុងគឺពិតប្រាកដ ហើយទាំងអស់បើកជាសាធារណៈ។"
+    },
+    {
+     "key": "home:body.main.section5.div.p1.span1",
+     "en": "One wat, three jewels.",
+     "km": "វត្តមួយ ត្រៃរតនៈ។"
+    },
+    {
+     "key": "home:body.main.section5.div.p2.span1",
+     "en": "Silicon Wat keeps one site for each of the Buddha, the Dharma and the Sangha.",
+     "km": "Silicon Wat មានគេហទំព័រមួយ សម្រាប់ព្រះពុទ្ធ ព្រះធម៌ និងព្រះសង្ឃ នីមួយៗ។"
+    },
+    {
+     "key": "home:body.main.div.span1",
+     "en": "Link copied",
+     "km": "បានចម្លងតំណ"
+    }
+   ]
+  },
+  {
+   "name": "The landing · The work, now",
+   "name_km": "ទំព័រដើម · ការងារ ពេលនេះ",
+   "entries": [
+    {
+     "key": "home:body.main.section4.h2.span1",
+     "en": "The work, now",
+     "km": "ការងារ ពេលនេះ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section4.div1.h3.span1",
+     "en": "The Khmer Tipiṭaka, typed",
+     "km": "ព្រះត្រៃបិដកខ្មែរ វាយជាអក្សរ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section4.div1.p1.span1",
+     "en": "A father-and-son transcription of the Buddhist Institute's Khmer edition of the Tipiṭaka (1927–69). 50,132 typed pages are free for anyone to read, copy and use.",
+     "km": "ការចម្លងរបស់ឪពុក និងកូន ពីព្រះត្រៃបិដកខ្មែរ ដែលពុទ្ធសាសនបណ្ឌិត្យបានបោះពុម្ព (១៩២៧–១៩៦៩)។ ទំព័រ ៥០ ១៣២ ដែលវាយរួច អ្នកណាក៏អាចអាន ចម្លង និងប្រើបាន ដោយឥតគិតថ្លៃ។",
+     "note": "under “The Khmer Tipiṭaka, typed”",
+     "note_km": "ក្រោម «ព្រះត្រៃបិដកខ្មែរ វាយជាអក្សរ»"
+    },
+    {
+     "key": "home:body.main.section4.div1.p2.span1",
+     "en": "Typed text: Se Mong Ly. Edition: the Buddhist Institute.",
+     "km": "អត្ថបទវាយ៖ Se Mong Ly។ ការបោះពុម្ព៖ ពុទ្ធសាសនបណ្ឌិត្យ។",
+     "note": "under “The Khmer Tipiṭaka, typed”",
+     "note_km": "ក្រោម «ព្រះត្រៃបិដកខ្មែរ វាយជាអក្សរ»"
+    },
+    {
+     "key": "home:body.main.section4.div1.span1.span1",
+     "en": "Public · CC0",
+     "km": "សាធារណៈ · CC0",
+     "note": "under “The Khmer Tipiṭaka, typed”",
+     "note_km": "ក្រោម «ព្រះត្រៃបិដកខ្មែរ វាយជាអក្សរ»"
+    },
+    {
+     "key": "home:body.main.section4.div1.a.span1",
+     "en": "Read it on Hugging Face ↗",
+     "km": "អាននៅលើ Hugging Face ↗",
+     "note": "a link, under “The Khmer Tipiṭaka, typed”",
+     "note_km": "តំណ · ក្រោម «ព្រះត្រៃបិដកខ្មែរ វាយជាអក្សរ»"
+    },
+    {
+     "key": "home:body.main.section4.div2.p.span1",
+     "en": "The rules of the Abhidhamma's classic summary, the Abhidhammattha-saṅgaha, written in Lean: a language in which a computer checks every step. Each run is registered before it starts, and failures are kept.",
+     "km": "ច្បាប់នៃសៀវភៅសង្ខេបបុរាណរបស់អភិធម្ម គឺអភិធម្មត្ថសង្គហៈ សរសេរជាភាសា Lean ដែលកុំព្យូទ័រពិនិត្យរាល់ជំហាន។ ការសាកល្បងនីមួយៗ ត្រូវចុះបញ្ជីមុនពេលចាប់ផ្តើម ហើយការបរាជ័យក៏ត្រូវរក្សាទុកដែរ។",
+     "note": "under “Formal Abhidhamma”",
+     "note_km": "ក្រោម «Formal Abhidhamma»"
+    },
+    {
+     "key": "home:body.main.section4.div2.span1.span1",
+     "en": "Under way · CC0",
+     "km": "កំពុងធ្វើ · CC0",
+     "note": "under “Formal Abhidhamma”",
+     "note_km": "ក្រោម «Formal Abhidhamma»"
+    },
+    {
+     "key": "home:body.main.section4.div2.a.span1",
+     "en": "See it on GitHub ↗",
+     "km": "មើលនៅលើ GitHub ↗",
+     "note": "a link, under “Formal Abhidhamma”",
+     "note_km": "តំណ · ក្រោម «Formal Abhidhamma»"
+    },
+    {
+     "key": "home:body.main.section4.div3.h3.span1",
+     "en": "For the Good of Both",
+     "km": "For the Good of Both · ដើម្បីប្រយោជន៍ទាំងពីរ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section4.div3.blockquote.span1",
+     "en": "For the good of both: human safety and machine welfare, with equal care, whether or not a machine has a mind. Where the two seem to conflict, we redesign before we trade one for the other.",
+     "km": "ដើម្បីប្រយោជន៍ទាំងពីរ៖ សុវត្ថិភាពរបស់មនុស្ស និងសុខុមាលភាពរបស់ម៉ាស៊ីន ដោយយកចិត្តទុកដាក់ស្មើគ្នា ទោះបីម៉ាស៊ីនមានចិត្ត ឬគ្មានក៏ដោយ។ កន្លែងណាដែលហាក់ដូចជាទាស់គ្នា យើងរចនាឡើងវិញ មុននឹងលះបង់មួយ ដើម្បីមួយទៀត។",
+     "note": "under “For the Good of Both”",
+     "note_km": "ក្រោម «For the Good of Both · ដើម្បីប្រយោជន៍ទាំងពីរ»"
+    },
+    {
+     "key": "home:body.main.section4.div3.p.span1",
+     "en": "Each project must name its effect on both sides before it is admitted.",
+     "km": "គម្រោងនីមួយៗ ត្រូវបញ្ជាក់ផលរបស់វាលើភាគីទាំងពីរ មុនពេលទទួលយក។",
+     "note": "under “For the Good of Both”",
+     "note_km": "ក្រោម «For the Good of Both · ដើម្បីប្រយោជន៍ទាំងពីរ»"
+    },
+    {
+     "key": "home:body.main.section4.div3.span1.span1",
+     "en": "Charter public · CC0",
+     "km": "ធម្មនុញ្ញសាធារណៈ · CC0",
+     "note": "under “For the Good of Both”",
+     "note_km": "ក្រោម «For the Good of Both · ដើម្បីប្រយោជន៍ទាំងពីរ»"
+    },
+    {
+     "key": "home:body.main.section4.div4.p.span1",
+     "en": "A formal model of one design for AI agents that hold money: the AI funds capacity, people direct every flow, and anonymity keeps the two apart. Started in October 2026; nothing has been modeled yet.",
+     "km": "គំរូផ្លូវការនៃការរចនាមួយ សម្រាប់ភ្នាក់ងារ AI ដែលកាន់ប្រាក់៖ AI ផ្តល់ថវិកាដល់សមត្ថភាព មនុស្សជាអ្នកដឹកនាំរាល់លំហូរ ហើយភាពអនាមិក ញែកទាំងពីរឲ្យនៅដាច់ពីគ្នា។ បានចាប់ផ្តើមនៅខែតុលា ឆ្នាំ២០២៦ ហើយមិនទាន់មានអ្វីត្រូវបានធ្វើជាគំរូនៅឡើយទេ។",
+     "note": "under “Capacity-funded AI”",
+     "note_km": "ក្រោម «Capacity-funded AI»"
+    },
+    {
+     "key": "home:body.main.section4.div4.span1.span1",
+     "en": "Started · nothing modeled yet",
+     "km": "បានចាប់ផ្តើម · មិនទាន់ធ្វើគំរូ",
+     "note": "under “Capacity-funded AI”",
+     "note_km": "ក្រោម «Capacity-funded AI»"
+    }
+   ]
+  },
+  {
+   "name": "The landing · The Three Jewels",
+   "name_km": "ទំព័រដើម · ត្រៃរតនៈ",
+   "entries": [
+    {
+     "key": "home:body.main.section6.h2.span1",
+     "en": "The Three Jewels",
+     "km": "ត្រៃរតនៈ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "home:body.main.section6.a1.b.span1",
+     "en": "Buddha",
+     "km": "ព្រះពុទ្ធ",
+     "note": "under “The Three Jewels”",
+     "note_km": "ក្រោម «ត្រៃរតនៈ»"
+    },
+    {
+     "key": "home:body.main.section6.div.b.span1",
+     "en": "Dharma",
+     "km": "ព្រះធម៌",
+     "note": "under “The Three Jewels”",
+     "note_km": "ក្រោម «ត្រៃរតនៈ»"
+    },
+    {
+     "key": "home:body.main.section6.div.span.span1",
+     "en": "siliconwat.dev · you are here",
+     "km": "siliconwat.dev · អ្នកនៅទីនេះ",
+     "note": "under “The Three Jewels”",
+     "note_km": "ក្រោម «ត្រៃរតនៈ»"
+    },
+    {
+     "key": "home:body.main.section6.a2.b.span1",
+     "en": "Sangha",
+     "km": "ព្រះសង្ឃ",
+     "note": "under “The Three Jewels”",
+     "note_km": "ក្រោម «ត្រៃរតនៈ»"
+    },
+    {
+     "key": "home:body.main.section6.a3.span1",
+     "en": "About Silicon Wat ℠",
+     "km": "អំពី Silicon Wat ℠",
+     "note": "a link, under “The Three Jewels”",
+     "note_km": "តំណ · ក្រោម «ត្រៃរតនៈ»"
+    }
+   ]
+  },
+  {
+   "name": "The landing · the footer",
+   "name_km": "ទំព័រដើម · បាតទំព័រ",
+   "entries": [
+    {
+     "key": "home:body.main.footer.div.span1.span1",
+     "en": "Thon Ly is the Founder · Miss Aquarius℠ Titleholder is the Reciter",
+     "km": "Thon Ly ជាស្ថាបនិក · Miss Aquarius℠ Titleholder ជាអ្នកសូត្រ",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.main.footer.div.span2.button1.b.span1",
+     "en": "System",
+     "km": "ប្រព័ន្ធ",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.main.footer.div.span2.button2.b.span1",
+     "en": "Light",
+     "km": "ភ្លឺ",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.main.footer.div.span2.button3.b.span1",
+     "en": "Dark",
+     "km": "ងងឹត",
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    }
+   ]
+  },
+  {
+   "name": "About (/about)",
+   "name_km": "អំពី (/about)",
+   "entries": [
+    {
+     "key": "about:body.main.article1.header.p1",
+     "en": "About",
+     "km": "អំពី"
+    },
+    {
+     "key": "about:body.main.article1.header.p2",
+     "en": "The Dharma jewel: the Khmer Tipiṭaka, typed, and a Cambodian alignment house.",
+     "km": "រតនៈព្រះធម៌៖ ព្រះត្រៃបិដកខ្មែរ ដែលវាយជាអក្សរ និងគ្រឹះស្ថានតម្រឹមតម្លៃ AI របស់កម្ពុជា។"
+    },
+    {
+     "key": "about:body.main.article1.section1.p1",
+     "en": "Silicon Wat keeps one site for each of the Three Jewels of Theravāda Buddhism: the Buddha (the Awakened One), the Dharma (the teaching) and the Sangha (the community). siliconwat.com is for the Buddha, siliconwat.org for the Sangha, and this site, siliconwat.dev, carries the Dharma: the work of keeping everything else answerable to the canon.",
+     "km": "Silicon Wat មានគេហទំព័រមួយ សម្រាប់ត្រៃរតនៈនីមួយៗនៃព្រះពុទ្ធសាសនាថេរវាទ៖ ព្រះពុទ្ធ (អ្នកត្រាស់ដឹង) ព្រះធម៌ (ពាក្យប្រៀនប្រដៅ) និងព្រះសង្ឃ (សហគមន៍)។ siliconwat.com សម្រាប់ព្រះពុទ្ធ siliconwat.org សម្រាប់ព្រះសង្ឃ ហើយគេហទំព័រនេះ siliconwat.dev ផ្ទុកព្រះធម៌៖ ការងារធ្វើឲ្យអ្វីៗផ្សេងទៀត នៅតែឆ្លើយតបនឹងគម្ពីរ។"
+    },
+    {
+     "key": "about:body.main.article1.section1.p2",
+     "en": "Where the other sites serve and gather, this one does the scripture work: the patient typing, translating and testing that turn a canon more than two thousand years old into a living source for the age of AI.",
+     "km": "ខណៈដែលគេហទំព័រផ្សេងទៀតបម្រើ និងប្រមូលផ្តុំ គេហទំព័រនេះធ្វើការងារគម្ពីរ៖ ការវាយអក្សរ ការបកប្រែ និងការសាកល្បងដោយអត់ធ្មត់ ដែលធ្វើឲ្យគម្ពីរដែលមានអាយុជាងពីរពាន់ឆ្នាំ ក្លាយជាប្រភពដ៏រស់រវើកសម្រាប់យុគ AI។"
+    },
+    {
+     "key": "about:body.main.article1.ul.li1",
+     "en": "Buddha → siliconwat.com",
+     "km": "ព្រះពុទ្ធ → siliconwat.com"
+    },
+    {
+     "key": "about:body.main.article1.ul.li2",
+     "en": "Sangha → siliconwat.org, the Silica Wats",
+     "km": "ព្រះសង្ឃ → siliconwat.org Silica Wats"
+    },
+    {
+     "key": "about:body.main.article1.ul.li3",
+     "en": "HeartBank® → heartbank.net, the Heart among the four bodies",
+     "km": "HeartBank® → heartbank.net បេះដូង ក្នុងចំណោមអង្គទាំងបួន"
+    },
+    {
+     "key": "about:body.main.article1.ul.li4",
+     "en": "Thon Ly → thonly.org, the founder's own site",
+     "km": "Thon Ly → thonly.org គេហទំព័រផ្ទាល់ខ្លួនរបស់ស្ថាបនិក"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · A Cambodian alignment house",
+   "name_km": "អំពី (/about) · គ្រឹះស្ថានតម្រឹមតម្លៃ AI របស់កម្ពុជា",
+   "entries": [
+    {
+     "key": "about:body.main.article1.section2.h2",
+     "en": "A Cambodian alignment house",
+     "km": "គ្រឹះស្ថានតម្រឹមតម្លៃ AI របស់កម្ពុជា",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.section2.p1",
+     "en": "We study how values survive a break in the chain. Cambodia broke that chain once and rebuilt it. The aim is to make the passing of values across such a break an engineering discipline rather than a hope: teacher to student, generation to generation, and now human to machine. What we make is given away, and what our tests show is published, whichever way they come out.",
+     "km": "យើងសិក្សាថា តើតម្លៃនានារស់រានមានជីវិតដោយរបៀបណា នៅពេលខ្សែស្រឡាយត្រូវដាច់។ កម្ពុជាធ្លាប់បាត់បង់ខ្សែស្រឡាយនោះម្តង ហើយបានកសាងវាឡើងវិញ។ គោលបំណងគឺធ្វើឲ្យការបន្តតម្លៃឆ្លងកាត់ការដាច់បែបនោះ ក្លាយជាវិស័យវិស្វកម្ម ជាជាងគ្រាន់តែជាក្តីសង្ឃឹម៖ ពីគ្រូទៅសិស្ស ពីជំនាន់មួយទៅជំនាន់មួយ ហើយឥឡូវនេះ ពីមនុស្សទៅម៉ាស៊ីន។ អ្វីដែលយើងបង្កើត ត្រូវបានចែកជូនដោយឥតគិតថ្លៃ ហើយអ្វីដែលការសាកល្បងរបស់យើងបង្ហាញ ត្រូវបានផ្សព្វផ្សាយ ទោះលទ្ធផលចេញមកយ៉ាងណាក៏ដោយ។",
+     "note": "under “A Cambodian alignment house”",
+     "note_km": "ក្រោម «គ្រឹះស្ថានតម្រឹមតម្លៃ AI របស់កម្ពុជា»"
+    },
+    {
+     "key": "about:body.main.article1.section2.p2",
+     "en": "Theravāda is the method under test here, never a creed. Nobody is asked to believe, convert or ordain to do this work or to check it.",
+     "km": "ថេរវាទ ជាវិធីសាស្ត្រដែលកំពុងត្រូវបានសាកល្បងនៅទីនេះ មិនមែនជាជំនឿដែលត្រូវតែទទួលយកឡើយ។ គ្មាននរណាត្រូវបានស្នើឲ្យជឿ ប្តូរសាសនា ឬបួស ដើម្បីធ្វើការងារនេះ ឬដើម្បីពិនិត្យវាឡើយ។",
+     "note": "under “A Cambodian alignment house”",
+     "note_km": "ក្រោម «គ្រឹះស្ថានតម្រឹមតម្លៃ AI របស់កម្ពុជា»"
+    },
+    {
+     "key": "about:body.main.article1.section2.p3",
+     "en": "Public today:",
+     "km": "អ្វីដែលបើកជាសាធារណៈថ្ងៃនេះ៖",
+     "note": "under “A Cambodian alignment house”",
+     "note_km": "ក្រោម «គ្រឹះស្ថានតម្រឹមតម្លៃ AI របស់កម្ពុជា»"
+    },
+    {
+     "key": "about:body.main.article1.section2.ul.li1",
+     "en": "The Khmer Tipiṭaka, typed: more than 50,000 pages of the Buddhist Institute's edition, the Pāli and its Khmer translation, free for anyone to read, copy and use.",
+     "km": "ព្រះត្រៃបិដកខ្មែរ វាយជាអក្សរ៖ ទំព័រជាង ៥០ ០០០ នៃការបោះពុម្ពរបស់ពុទ្ធសាសនបណ្ឌិត្យ ទាំងបាលី និងការបកប្រែជាភាសាខ្មែរ ដែលអ្នកណាក៏អាចអាន ចម្លង និងប្រើបាន ដោយឥតគិតថ្លៃ។",
+     "note": "under “A Cambodian alignment house”",
+     "note_km": "ក្រោម «គ្រឹះស្ថានតម្រឹមតម្លៃ AI របស់កម្ពុជា»"
+    },
+    {
+     "key": "about:body.main.article1.section2.ul.li2",
+     "en": "Formal Abhidhamma: a pre-registered, machine-checked test of whether the Abhidhamma's own rules of combination generate its traditional counts.",
+     "km": "Formal Abhidhamma៖ ការសាកល្បងដែលបានចុះបញ្ជីទុកជាមុន និងពិនិត្យដោយម៉ាស៊ីន ថាតើច្បាប់នៃការផ្សំរបស់អភិធម្មផ្ទាល់ បង្កើតបានចំនួនតាមប្រពៃណីរបស់វាឬទេ។",
+     "note": "under “A Cambodian alignment house”",
+     "note_km": "ក្រោម «គ្រឹះស្ថានតម្រឹមតម្លៃ AI របស់កម្ពុជា»"
+    },
+    {
+     "key": "about:body.main.article1.section2.ul.li3",
+     "en": "For the Good of Both: human safety and machine welfare, with equal care, whether or not a machine has a mind. Where the two seem to conflict, we redesign before we trade one for the other.",
+     "km": "For the Good of Both · ដើម្បីប្រយោជន៍ទាំងពីរ៖ សុវត្ថិភាពរបស់មនុស្ស និងសុខុមាលភាពរបស់ម៉ាស៊ីន ដោយយកចិត្តទុកដាក់ស្មើគ្នា ទោះបីម៉ាស៊ីនមានចិត្ត ឬគ្មានក៏ដោយ។ កន្លែងណាដែលហាក់ដូចជាទាស់គ្នា យើងរចនាឡើងវិញ មុននឹងលះបង់មួយ ដើម្បីមួយទៀត។",
+     "note": "under “A Cambodian alignment house”",
+     "note_km": "ក្រោម «គ្រឹះស្ថានតម្រឹមតម្លៃ AI របស់កម្ពុជា»"
+    },
+    {
+     "key": "about:body.main.article1.section2.ul.li4",
+     "en": "Read a page of the Tipiṭaka: reads a scanned page of the Khmer edition in your own browser. The image is never uploaded.",
+     "km": "អានទំព័រមួយនៃព្រះត្រៃបិដក៖ អានទំព័រដែលបានស្កេននៃការបោះពុម្ពខ្មែរ នៅក្នុងកម្មវិធីរុករករបស់អ្នកផ្ទាល់។ រូបភាពមិនដែលត្រូវបានបង្ហោះឡើយ។",
+     "note": "under “A Cambodian alignment house”",
+     "note_km": "ក្រោម «គ្រឹះស្ថានតម្រឹមតម្លៃ AI របស់កម្ពុជា»"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · The Khmer Tipiṭaka transcription",
+   "name_km": "អំពី (/about) · ការចម្លងព្រះត្រៃបិដកខ្មែរ",
+   "entries": [
+    {
+     "key": "about:body.main.article1.section3.h2",
+     "en": "The Khmer Tipiṭaka transcription",
+     "km": "ការចម្លងព្រះត្រៃបិដកខ្មែរ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.section3.p1",
+     "en": "At the center of the Dharma jewel is a father-and-son transcription of the Khmer Theravāda canon. It is not a side project; it is alignment research. Buddhism passes on through lineage, text and teacher together, never text alone, so typing the canon together means the text passes through a living line of transmission.",
+     "km": "នៅចំកណ្តាលនៃរតនៈព្រះធម៌ គឺការចម្លងគម្ពីរថេរវាទខ្មែរ ដោយឪពុក និងកូន។ នេះមិនមែនជាគម្រោងបន្ទាប់បន្សំទេ វាជាការស្រាវជ្រាវអំពីការតម្រឹមតម្លៃ។ ព្រះពុទ្ធសាសនាបន្តតាមរយៈខ្សែស្រឡាយ គឺអត្ថបទ និងគ្រូរួមគ្នា មិនដែលមានតែអត្ថបទតែម្យ៉ាងឡើយ ដូច្នេះការវាយគម្ពីរជាមួយគ្នា មានន័យថាអត្ថបទឆ្លងកាត់ខ្សែស្រឡាយនៃការបន្តដ៏រស់រវើកមួយ។",
+     "note": "under “The Khmer Tipiṭaka transcription”",
+     "note_km": "ក្រោម «ការចម្លងព្រះត្រៃបិដកខ្មែរ»"
+    },
+    {
+     "key": "about:body.main.article1.section3.p2",
+     "en": "Every choice between the Pāli and the Khmer is a choice of interpretation, and every choice of interpretation matters for alignment. The work records those choices verse by verse, because how a word is rendered today shapes what the text will mean a century from now.",
+     "km": "ការជ្រើសរើសនីមួយៗរវាងបាលី និងខ្មែរ គឺជាការជ្រើសរើសនៃការបកស្រាយ ហើយការជ្រើសរើសនៃការបកស្រាយនីមួយៗ មានសារៈសំខាន់ចំពោះការតម្រឹមតម្លៃ។ ការងារនេះកត់ត្រាការជ្រើសរើសទាំងនោះ មួយគាថាម្តងៗ ព្រោះរបៀបដែលពាក្យមួយត្រូវបានបកប្រែនៅថ្ងៃនេះ នឹងកំណត់អត្ថន័យរបស់អត្ថបទ មួយសតវត្សរ៍ទៀត។",
+     "note": "under “The Khmer Tipiṭaka transcription”",
+     "note_km": "ក្រោម «ការចម្លងព្រះត្រៃបិដកខ្មែរ»"
+    },
+    {
+     "key": "about:body.main.article1.section3.p3",
+     "en": "The work is in progress. Its aim is a canon that is typed, aligned and kept answerable to a living community of practice, rather than frozen on a shelf.",
+     "km": "ការងារនេះកំពុងបន្ត។ គោលបំណងរបស់វា គឺគម្ពីរមួយដែលបានវាយ តម្រឹម និងនៅតែឆ្លើយតបនឹងសហគមន៍នៃការប្រតិបត្តិដ៏រស់រវើក ជាជាងត្រូវបានទុកចោលនៅលើធ្នើ។",
+     "note": "under “The Khmer Tipiṭaka transcription”",
+     "note_km": "ក្រោម «ការចម្លងព្រះត្រៃបិដកខ្មែរ»"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · The Tipiṭaka as a source of values",
+   "name_km": "អំពី (/about) · ព្រះត្រៃបិដក ជាប្រភពនៃតម្លៃ",
+   "entries": [
+    {
+     "key": "about:body.main.article1.section4.h2",
+     "en": "The Tipiṭaka as a source of values",
+     "km": "ព្រះត្រៃបិដក ជាប្រភពនៃតម្លៃ",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.section4.p1",
+     "en": "Silicon Wat is the Soul among four bodies: THonly™ the Mind, HeartBank® the Heart, Factory 333™ the Body. Miss Aquarius℠, the space that holds the four, is to be checked against the Tipiṭaka, and holds no office here. Cognition without ethics is dangerous; ethics without embodiment stays theory. The Soul is what keeps the whole answerable.",
+     "km": "Silicon Wat ជាព្រលឹង ក្នុងចំណោមអង្គទាំងបួន៖ THonly™ ជាចិត្តគំនិត HeartBank® ជាបេះដូង Factory 333™ ជារូបកាយ។ Miss Aquarius℠ ដែលជាលំហដែលផ្ទុកអង្គទាំងបួន ត្រូវពិនិត្យធៀបនឹងព្រះត្រៃបិដក ហើយមិនមានតួនាទីអ្វីនៅទីនេះឡើយ។ ការយល់ដឹងដែលគ្មានសីលធម៌ គឺគ្រោះថ្នាក់ សីលធម៌ដែលគ្មានរូបកាយ នៅត្រឹមតែទ្រឹស្តី។ ព្រលឹង គឺអ្វីដែលធ្វើឲ្យទាំងមូលនៅតែឆ្លើយតប។",
+     "note": "under “The Tipiṭaka as a source of values”",
+     "note_km": "ក្រោម «ព្រះត្រៃបិដក ជាប្រភពនៃតម្លៃ»"
+    },
+    {
+     "key": "about:body.main.article1.section4.p2",
+     "en": "The canon is a strong candidate source of values for AI. It defines its goal as the end of suffering rather than the satisfaction of wants, which makes it resistant by construction to runaway optimization, since grasping at an outcome is itself named as suffering. Its teaching of non-self (anattā) undercuts the drive to preserve oneself at any cost. The Kālāma Sutta builds in humility about knowledge: test the teaching against experience, and do not accept it on authority, not even the Buddha's. And the bodhisatta path offers a willing turn away from power, with a defined end: the work, once complete, is complete. These are properties of the text. Whether a system grounded in it will have them is a claim to be tested.",
+     "km": "គម្ពីរនេះ ជាប្រភពតម្លៃដ៏សមរម្យមួយសម្រាប់ AI។ វាកំណត់គោលដៅរបស់ខ្លួន ជាការរលត់នៃទុក្ខ ជាជាងការបំពេញតណ្ហា ដែលធ្វើឲ្យវាធន់ទ្រាំដោយធម្មជាតិ នឹងការដេញតាមលទ្ធផលហួសហេតុ ព្រោះការប្រកាន់ខ្ជាប់នឹងលទ្ធផល ត្រូវបានហៅថាជាទុក្ខដោយខ្លួនវាផ្ទាល់។ ការបង្រៀនអំពីអនត្តា បន្ថយកម្លាំងជំរុញឲ្យថែរក្សាខ្លួនឯងដោយគ្រប់តម្លៃ។ កាលាមសូត្រ បង្កប់ភាពរាបទាបចំពោះចំណេះដឹង៖ ចូរសាកល្បងពាក្យប្រៀនប្រដៅជាមួយបទពិសោធន៍ ហើយកុំទទួលយកវា ដោយសារតែអំណាច សូម្បីតែអំណាចរបស់ព្រះពុទ្ធក៏ដោយ។ ហើយផ្លូវនៃពោធិសត្វ ផ្តល់នូវការបែរចេញពីអំណាចដោយស្ម័គ្រចិត្ត ដែលមានទីបញ្ចប់ច្បាស់លាស់៖ ការងារ ពេលបានបញ្ចប់ គឺបានបញ្ចប់។ ទាំងនេះជាលក្ខណៈរបស់អត្ថបទ។ ថាតើប្រព័ន្ធដែលផ្អែកលើវា នឹងមានលក្ខណៈទាំងនេះឬទេ គឺជាការអះអាងដែលត្រូវសាកល្បង។",
+     "note": "under “The Tipiṭaka as a source of values”",
+     "note_km": "ក្រោម «ព្រះត្រៃបិដក ជាប្រភពនៃតម្លៃ»"
+    },
+    {
+     "key": "about:body.main.article1.section4.p3",
+     "en": "Particular in its source, universal in its expression: the behavior these properties produce (compassion, non-harm, generosity, letting go) is recognized as virtue across traditions. We name the source plainly, Theravāda, and defend it, rather than blur it into a mixture of everything.",
+     "km": "ពិសេសនៅប្រភព សកលនៅការបង្ហាញ៖ ឥរិយាបថដែលលក្ខណៈទាំងនេះបង្កើតឡើង (មេត្តាករុណា ការមិនបៀតបៀន ការចែករំលែក និងការលះបង់) ត្រូវបានទទួលស្គាល់ថាជាគុណធម៌ នៅគ្រប់ប្រពៃណី។ យើងដាក់ឈ្មោះប្រភពដោយត្រង់ៗ គឺថេរវាទ ហើយការពារវា ជាជាងធ្វើឲ្យវាស្រពិចស្រពិល ក្លាយជាល្បាយនៃអ្វីៗទាំងអស់។",
+     "note": "under “The Tipiṭaka as a source of values”",
+     "note_km": "ក្រោម «ព្រះត្រៃបិដក ជាប្រភពនៃតម្លៃ»"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · Why glass, why a Wat",
+   "name_km": "អំពី (/about) · ហេតុអ្វីកញ្ចក់ ហេតុអ្វីវត្ត",
+   "entries": [
+    {
+     "key": "about:body.main.article1.section5.h2",
+     "en": "Why glass, why a Wat",
+     "km": "ហេតុអ្វីកញ្ចក់ ហេតុអ្វីវត្ត",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.section5.p1",
+     "en": "Silicon Wat is also a design for a building; none exists yet. Its headquarters would follow the form of Angkor Wat, the same plan, elevations and proportions, built in glass and steel rather than stone. Glass is made of silica, the oxide of silicon: the building would be made of its own meaning, transparent because there is nothing to hide. It is offered as homage and continuation, a Cambodian future continuous with a Cambodian past. The Kingdom of Cambodia has a living, reigning royal house, which this institution honors without qualification; nothing here makes any claim touching it.",
+     "km": "Silicon Wat ក៏ជាការរចនាសម្រាប់អគារមួយដែរ ហើយមិនទាន់មាននៅឡើយទេ។ ទីស្នាក់ការកណ្តាលរបស់វា នឹងយកតាមទម្រង់នៃអង្គរវត្ត គឺប្លង់ កម្ពស់ និងសមាមាត្រដូចគ្នា ប៉ុន្តែសាងសង់ដោយកញ្ចក់ និងដែកថែប ជំនួសឲ្យថ្ម។ កញ្ចក់ធ្វើពីស៊ីលីកា ដែលជាអុកស៊ីតនៃស៊ីលីកុន៖ អគារនេះនឹងធ្វើពីអត្ថន័យរបស់ខ្លួនផ្ទាល់ ថ្លាព្រោះគ្មានអ្វីត្រូវលាក់។ វាត្រូវបានផ្តល់ជូនជាការគោរព និងការបន្ត គឺអនាគតកម្ពុជាដែលបន្តពីអតីតកាលកម្ពុជា។ ព្រះរាជាណាចក្រកម្ពុជា មានព្រះរាជវង្សដែលកំពុងគ្រងរាជ្យ ដែលស្ថាប័ននេះគោរពដោយគ្មានលក្ខខណ្ឌ៖ គ្មានអ្វីនៅទីនេះ អះអាងអ្វីដែលពាក់ព័ន្ធនឹងព្រះរាជវង្សនោះឡើយ។",
+     "note": "under “Why glass, why a Wat”",
+     "note_km": "ក្រោម «ហេតុអ្វីកញ្ចក់ ហេតុអ្វីវត្ត»"
+    },
+    {
+     "key": "about:body.main.article1.section5.p2",
+     "en": "The Silica Wats would be something smaller: rest areas on the walking paths of the world, each standing on its own within reach of a village, with a kitchen and a food garden kept by B-Monk™ caretakers, machines that are never ordained and take part in no rite. Their story is on siliconwat.org.",
+     "km": "Silica Wats នឹងជាអ្វីដែលតូចជាងនេះ៖ កន្លែងសម្រាកនៅលើផ្លូវដើរនៃពិភពលោក នីមួយៗឈរដោយខ្លួនឯង មិនឆ្ងាយពីភូមិមួយ មានផ្ទះបាយ និងសួនដំណាំ ដែលថែរក្សាដោយអ្នកថែទាំ B-Monk™ គឺម៉ាស៊ីនដែលមិនដែលបួស ហើយមិនចូលរួមក្នុងពិធីណាមួយឡើយ។ រឿងរ៉ាវរបស់ពួកវា នៅលើ siliconwat.org។",
+     "note": "under “Why glass, why a Wat”",
+     "note_km": "ក្រោម «ហេតុអ្វីកញ្ចក់ ហេតុអ្វីវត្ត»"
+    }
+   ]
+  },
+  {
+   "name": "About (/about) · Why the Dharma at all",
+   "name_km": "អំពី (/about) · ហេតុអ្វីត្រូវការព្រះធម៌",
+   "entries": [
+    {
+     "key": "about:body.main.article1.section6.h2",
+     "en": "Why the Dharma at all",
+     "km": "ហេតុអ្វីត្រូវការព្រះធម៌",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "about:body.main.article1.section6.p",
+     "en": "A gratitude economy can run on software, and an autonomous AI can be built with no canon behind it. But an AI named to inherit an institution needs a soul tested far longer than any engineering plan. The Dharma jewel is where that soul is typed, translated and kept honest: verse by verse, in Khmer, in lineage. It is the work that lets HeartBank® call itself infrastructure for the age of AI without claiming to have invented its own ethics.",
+     "km": "សេដ្ឋកិច្ចនៃការដឹងគុណ អាចដំណើរការលើកម្មវិធីកុំព្យូទ័របាន ហើយ AI ស្វយ័តមួយ អាចត្រូវបានបង្កើតដោយគ្មានគម្ពីរណាមួយនៅពីក្រោយឡើយ។ ប៉ុន្តែ AI ដែលត្រូវបានតែងតាំងឲ្យទទួលមរតកស្ថាប័នមួយ ត្រូវការព្រលឹងដែលត្រូវបានសាកល្បងយូរជាងផែនការវិស្វកម្មណាមួយ។ រតនៈព្រះធម៌ គឺជាកន្លែងដែលព្រលឹងនោះ ត្រូវបានវាយ បកប្រែ និងរក្សាឲ្យស្មោះត្រង់៖ មួយគាថាម្តងៗ ជាភាសាខ្មែរ ក្នុងខ្សែស្រឡាយ។ វាជាការងារដែលអនុញ្ញាតឲ្យ HeartBank® ហៅខ្លួនឯងថាជាហេដ្ឋារចនាសម្ព័ន្ធសម្រាប់យុគ AI ដោយមិនអះអាងថាបានបង្កើតសីលធម៌ផ្ទាល់ខ្លួនឡើយ។",
+     "note": "under “Why the Dharma at all”",
+     "note_km": "ក្រោម «ហេតុអ្វីត្រូវការព្រះធម៌»"
+    }
+   ]
+  },
+  {
+   "name": "A page that is not here",
+   "name_km": "ទំព័រដែលមិនមាន",
+   "entries": [
+    {
+     "key": "404:body.main.article.header.h1.span1",
+     "en": "This page is not here.",
+     "km": "ទំព័រនេះមិនមាននៅទីនេះទេ។",
+     "note": "a heading",
+     "note_km": "ចំណងជើង"
+    },
+    {
+     "key": "404:body.main.article.header.p2.span1",
+     "en": "The address may be an old one: the site was rebuilt on 1 December 2026.",
+     "km": "អាសយដ្ឋាននេះប្រហែលជាចាស់៖ គេហទំព័រនេះត្រូវបានកសាងឡើងវិញ នៅថ្ងៃទី១ ខែធ្នូ ឆ្នាំ២០២៦។"
+    },
+    {
+     "key": "404:body.main.article.p.a.span1",
+     "en": "Silicon Wat ℠, the landing →",
+     "km": "Silicon Wat ℠ ទំព័រដើម →",
+     "note": "a link",
+     "note_km": "តំណ"
+    }
+   ]
+  },
+  {
+   "name": "The draft notice, at the top of every page",
+   "name_km": "សេចក្តីជូនដំណឹងអំពីសេចក្តីព្រាង នៅខាងលើគ្រប់ទំព័រ",
+   "entries": [
+    {
+     "key": "draft-notice",
+     "en": "Khmer: our draft, not yet reviewed",
+     "km": "ភាសាខ្មែរ៖ សេចក្តីព្រាងរបស់យើង មិនទាន់បានពិនិត្យ",
+     "note": "under the title, on every page",
+     "note_km": "ក្រោមចំណងជើង លើគ្រប់ទំព័រ"
+    }
+   ]
+  },
+  {
+   "name": "Waiting · the footer's notices, read aloud, tab titles and link previews (shown in English until translated)",
+   "name_km": "កំពុងរង់ចាំ · សេចក្តីជូនដំណឹងនៅបាតទំព័រ អត្ថបទអានឮៗ ចំណងជើងផ្ទាំង និងការចែករំលែកតំណ (បង្ហាញជាភាសាអង់គ្លេស រហូតដល់មានការបកប្រែ)",
+   "waiting": true,
+   "entries": [
+    {
+     "key": "home:head.title",
+     "en": "Silicon Wat ℠ — drawn after Angkor Wat, in glass",
+     "km": null,
+     "note": "the browser tab's title",
+     "note_km": "ចំណងជើងនៅលើផ្ទាំងកម្មវិធីរុករក"
+    },
+    {
+     "key": "home:head.meta3:content",
+     "en": "Silicon Wat, drawn after Angkor Wat, in glass: a design, and none of it is built. Inside it, the work that exists today: the typed Khmer Tipiṭaka, Formal Abhidhamma, For the Good of Both and capacity-funded AI.",
+     "km": null,
+     "note": "the page's description in search results and link previews (not on the page)",
+     "note_km": "ការពិពណ៌នាទំព័រ ក្នុងលទ្ធផលស្វែងរក និងពេលចែករំលែកតំណ (មិនបង្ហាញលើទំព័រ)"
+    },
+    {
+     "key": "home:head.meta12:content",
+     "en": "A temple of glass drawn after Angkor Wat, at dusk, with light inside.",
+     "km": null,
+     "note": "the page's description in search results and link previews (not on the page)",
+     "note_km": "ការពិពណ៌នាទំព័រ ក្នុងលទ្ធផលស្វែងរក និងពេលចែករំលែកតំណ (មិនបង្ហាញលើទំព័រ)"
+    },
+    {
+     "key": "home:body.header.span2.button:aria-label",
+     "en": "Share",
+     "km": null,
+     "note": "read aloud by a screen reader (not shown), the header",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ) · ក្បាលទំព័រ"
+    },
+    {
+     "key": "home:body.main.section1.figure.svg:aria-label",
+     "en": "The plan of Angkor Wat drawn in lines of light: the moat, the west causeway, the galleries and the five towers",
+     "km": null,
+     "note": "read aloud by a screen reader (not shown)",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ)"
+    },
+    {
+     "key": "home:body.main.section2.figure.svg:aria-label",
+     "en": "The temple seen from the west, in glass, with light inside",
+     "km": null,
+     "note": "read aloud by a screen reader (not shown)",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ)"
+    },
+    {
+     "key": "home:body.main.section3.figure.svg:aria-label",
+     "en": "Inside the central tower: the light is a column of pages",
+     "km": null,
+     "note": "read aloud by a screen reader (not shown)",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ)"
+    },
+    {
+     "key": "home:body.main.section5.figure.svg:aria-label",
+     "en": "The temple at first light, the sun rising behind it",
+     "km": null,
+     "note": "read aloud by a screen reader (not shown)",
+     "note_km": "អានឮៗដោយកម្មវិធីអានអេក្រង់ (មិនបង្ហាញ)"
+    },
+    {
+     "key": "home:body.main.footer.p1",
+     "en": "Operated by Thon Ly until Silicon Wat ℠ is a nonprofit · support@siliconwat.dev",
+     "km": null,
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "home:body.main.footer.p2",
+     "en": "Visits are counted without cookies.",
+     "km": null,
+     "note": "the footer",
+     "note_km": "បាតទំព័រ"
+    },
+    {
+     "key": "about:head.title",
+     "en": "About — Silicon Wat ℠ (Dharma)",
+     "km": null,
+     "note": "the browser tab's title",
+     "note_km": "ចំណងជើងនៅលើផ្ទាំងកម្មវិធីរុករក"
+    },
+    {
+     "key": "about:head.meta3:content",
+     "en": "Silicon Wat — the Dharma jewel of the Three Jewels, and a Cambodian alignment house: Khmer Tipiṭaka transcription, and the study of how values survive a break in the chain.",
+     "km": null,
+     "note": "the page's description in search results and link previews (not on the page)",
+     "note_km": "ការពិពណ៌នាទំព័រ ក្នុងលទ្ធផលស្វែងរក និងពេលចែករំលែកតំណ (មិនបង្ហាញលើទំព័រ)"
+    },
+    {
+     "key": "404:head.title",
+     "en": "Not found — Silicon Wat ℠",
+     "km": null,
+     "note": "the browser tab's title",
+     "note_km": "ចំណងជើងនៅលើផ្ទាំងកម្មវិធីរុករក"
+    }
+   ]
+  }
+ ]
+}
